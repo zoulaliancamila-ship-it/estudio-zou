@@ -58,6 +58,8 @@
   --red: #7a0c1e;
   --red-deep: #4d0812;
   --red-onbg: #d0707a;
+  --rose-light: #f2b8bd;
+  --green-footer: #2e5432;
   --yellow: #f4de8b;
   --line: rgba(43, 42, 34, 0.16);
   --line-onbg: rgba(251, 246, 236, 0.16);
@@ -161,7 +163,7 @@ h3 {
     transform: translateY(-6px);
   }
   to {
-    opacity: 0.82;
+    opacity: 1;
     transform: none;
   }
 }
@@ -302,7 +304,6 @@ h3 {
   font-family: var(--font-text);
   font-size: 1rem;
   line-height: 1.7;
-  opacity: 0.85;
 }
 
 .next {
@@ -320,7 +321,6 @@ h3 {
   font-family: var(--font-label);
   font-size: 0.8rem;
   font-weight: 700;
-  opacity: 0.7;
 }
 .next__title {
   font-family: var(--font-title);
@@ -561,7 +561,6 @@ h3 {
   font-size: 1rem;
   font-weight: 500;
   letter-spacing: 0.08em;
-  opacity: 0.85;
 }
 .hero__by-name {
   font-family: var(--font-script);
@@ -576,7 +575,6 @@ h3 {
   font-family: var(--font-text);
   font-size: 1rem;
   line-height: 1.7;
-  opacity: 0.9;
 }
 .hero__services {
   display: flex;
@@ -862,7 +860,6 @@ h3 {
   font-family: var(--font-text);
   font-size: 1.02rem;
   line-height: 1.7;
-  opacity: 0.9;
 }
 
 .polaroids {
@@ -1088,7 +1085,6 @@ h3 {
   font-family: var(--font-text);
   font-size: 1rem;
   line-height: 1.7;
-  opacity: 0.85;
 }
 
 .project__media {
@@ -1143,7 +1139,7 @@ h3 {
 .project__cat {
   display: block;
   margin-bottom: 6px;
-  color: var(--red-onbg);
+  color: var(--rose-light);
   font-family: var(--font-label);
   font-size: 0.72rem;
   font-weight: 700;
@@ -1157,7 +1153,6 @@ h3 {
   font-family: var(--font-text);
   font-size: 0.9rem;
   line-height: 1.5;
-  opacity: 0.75;
 }
 
 .reviews {
@@ -1365,7 +1360,6 @@ summary:hover .faq__q {
   font-family: var(--font-text);
   font-size: 0.9rem;
   line-height: 1.65;
-  opacity: 0.82;
   animation: faqIn 0.35s ease;
 }
 .faq__a a {
@@ -1518,7 +1512,7 @@ summary:hover .faq__q {
 
 .footer {
   padding: 40px var(--gutter) 26px;
-  background: var(--green);
+  background: var(--green-footer);
   border-top: 1px solid rgba(244, 222, 139, 0.35);
   font-family: var(--font-label);
   font-size: 0.8rem;
@@ -1581,7 +1575,6 @@ summary:hover .faq__q {
 .footer__copy {
   margin: 18px 0 0;
   text-align: center;
-  opacity: 0.7;
 }
 
 @media (prefers-reduced-motion: reduce) {

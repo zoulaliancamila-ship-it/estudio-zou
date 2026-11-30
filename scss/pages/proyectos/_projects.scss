@@ -26,7 +26,6 @@
   font-family: font(text);
   font-size: 1rem;
   line-height: 1.7;
-  opacity: 0.85;
 }
 
 .project {
@@ -93,7 +92,7 @@
   &__cat {
     display: block;
     margin-bottom: 6px;
-    color: color(red-onbg);
+    color: color(rose-light);
     font-family: font(label);
     font-size: 0.72rem;
     font-weight: 700;
@@ -109,6 +108,5 @@
     font-family: font(text);
     font-size: 0.9rem;
     line-height: 1.5;
-    opacity: 0.75;
   }
 }
