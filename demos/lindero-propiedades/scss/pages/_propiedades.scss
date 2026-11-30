@@ -1,0 +1,64 @@
+// Listado de propiedades con filtros
+@use "../abstracts" as *;
+
+.filters {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1.3fr auto;
+  align-items: end;
+  gap: 1.5rem 2.5rem;
+  padding-bottom: 2rem;
+  border-bottom: 1px solid color(travertine);
+
+  .toggle {
+    min-height: 3rem;
+  }
+
+  @include respond(lg) {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  @include respond(sm) {
+    grid-template-columns: 1fr;
+  }
+}
+
+.listings {
+  &__count {
+    margin-block: 1.5rem 2rem;
+    @include spec-text;
+    color: color(ink-soft);
+  }
+
+  &__grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 3.5rem 2rem;
+
+    @include respond(lg) {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    @include respond(sm) {
+      grid-template-columns: 1fr;
+    }
+  }
+}
+
+// Estado vacío: indica qué hacer
+.empty {
+  display: grid;
+  justify-items: start;
+  gap: 1rem;
+  padding: 3rem 0;
+
+  &__title {
+    font-family: font(display);
+    font-size: fs(xl);
+    font-weight: 300;
+    line-height: 1.1;
+  }
+
+  p:not(.empty__title) {
+    color: color(ink-soft);
+  }
+}

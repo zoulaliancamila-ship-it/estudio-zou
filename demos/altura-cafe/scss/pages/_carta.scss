@@ -1,0 +1,64 @@
+// La carta: lista con puntos guía entre plato y precio
+@use "../abstracts" as *;
+
+.menu {
+  &__panel {
+    animation: panel-in 0.3s $ease;
+  }
+
+  &__list {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    column-gap: 4rem;
+
+    @include respond(md) {
+      grid-template-columns: 1fr;
+    }
+  }
+}
+
+.dish {
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  grid-template-areas:
+    "name dots price"
+    "desc desc desc";
+  align-items: baseline;
+  gap: 0.2rem 0.6rem;
+  padding-block: 1.1rem;
+  border-bottom: 1px solid color(sage-deep);
+
+  &::after {
+    content: "";
+    grid-area: dots;
+    border-bottom: 2px dotted color(roast-soft);
+    opacity: 0.5;
+    transform: translateY(-0.3em);
+  }
+
+  &__name {
+    grid-area: name;
+    font-family: font(display);
+    font-weight: 700;
+    font-size: fs(md);
+  }
+
+  &__desc {
+    grid-area: desc;
+    color: color(roast-soft);
+    font-style: italic;
+  }
+
+  &__price {
+    grid-area: price;
+    font-family: font(display);
+    font-weight: 800;
+    font-size: fs(md);
+  }
+}
+
+@keyframes panel-in {
+  from {
+    opacity: 0;
+  }
+}

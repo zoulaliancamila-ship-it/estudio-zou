@@ -1,0 +1,77 @@
+// Contacto: canales directos + formulario
+@use "../abstracts" as *;
+
+.contact {
+  &__grid {
+    display: grid;
+    grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr);
+    gap: clamp(2rem, 6vw, 5rem);
+    align-items: start;
+
+    @include respond(md) {
+      grid-template-columns: 1fr;
+    }
+  }
+
+  &__channels {
+    display: grid;
+    gap: 1rem;
+
+    li {
+      padding-top: 1rem;
+      border-top: 2px solid color(ink);
+    }
+
+    span {
+      display: block;
+      font-size: fs(sm);
+      color: color(ink-soft);
+    }
+
+    a,
+    p {
+      font-family: font(display);
+      font-size: fs(lg);
+      line-height: 1.1;
+      text-decoration: none;
+      @include focus-ring;
+    }
+
+    a:hover {
+      color: color(cobalt);
+    }
+  }
+}
+
+.form {
+  display: grid;
+  gap: 1rem;
+  padding: clamp(1.5rem, 4vw, 2.5rem);
+  border-radius: $radius;
+  background: color(lilac);
+
+  &__row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem 1.25rem;
+
+    @include respond(sm) {
+      grid-template-columns: 1fr;
+    }
+  }
+
+  .btn {
+    justify-self: start;
+  }
+
+  &__success {
+    padding: 1rem 1.25rem;
+    border-radius: $radius;
+    background: color(snow);
+    font-weight: 500;
+
+    &:focus {
+      outline: none;
+    }
+  }
+}

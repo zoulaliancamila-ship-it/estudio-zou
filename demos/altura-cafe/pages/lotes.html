@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Café en grano | Altura</title>
+  <meta name="description" content="Los cuatro orígenes que tostamos esta temporada: Colombia, Etiopía, Perú y Honduras. Reservá tu bolsa de 250 g y retirala en Palermo.">
+  <meta name="theme-color" content="#dde3d3">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23b3262e'/%3E%3Cpath d='M12 46 28 18l8 14 5-8 11 22z' fill='%23f3f5ee'/%3E%3C/svg%3E">
+
+  <!-- Tipografías: Fontshare (un link por familia) -->
+  <link rel="preconnect" href="https://api.fontshare.com" crossorigin>
+  <link rel="stylesheet" href="https://api.fontshare.com/v2/css?f[]=cabinet-grotesk@500,700,800&amp;display=swap">
+  <link rel="stylesheet" href="https://api.fontshare.com/v2/css?f[]=erode@400,401,500&amp;display=swap">
+
+  <!-- Estilos compilados desde scss/main.scss -->
+  <link rel="stylesheet" href="../css/styles.css">
+  <script src="../js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+  <!-- ================= HEADER ================= -->
+  <header class="header" id="header">
+    <div class="header__inner">
+      <a class="logo" href="../index.html" aria-label="Altura, ir al inicio">
+        <svg class="logo__mark" viewBox="0 0 40 24" aria-hidden="true"><path d="M1 23 14 3l7 10 5-6 13 16z"/></svg>
+        <span class="logo__word">Altura</span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav">
+        <span class="nav-toggle__bar"></span>
+        <span class="visually-hidden">Abrir menú</span>
+      </button>
+
+      <nav class="nav" id="nav" aria-label="Principal">
+        <ul class="nav__list" role="list">
+          <li><a class="nav__link" href="lotes.html" aria-current="page">Café en grano</a></li>
+          <li><a class="nav__link" href="receta.html">Receta en casa</a></li>
+          <li><a class="nav__link" href="carta.html">Carta</a></li>
+          <li><a class="nav__link" href="visitanos.html">Visitanos</a></li>
+        </ul>
+        <a class="reserved" href="lotes.html">
+          Tus reservas <span class="reserved__count" data-reserved-count>0</span>
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido">
+    <header class="page-head">
+      <h1 class="page-head__title">Café en grano</h1>
+      <p class="page-head__lead">Cuatro orígenes por temporada. Cuanto más alto crece el café, más lento madura y más dulce llega a la taza: por eso la barra muestra la altitud de cada finca.</p>
+    </header>
+
+    <section class="section lots" aria-label="Orígenes disponibles">
+      <ul class="lots__list" role="list">
+        <li class="lot" style="--alt: 1740">
+          <div class="lot__origin">
+            <h2>Huila, Colombia</h2>
+            <p>Finca El Mirador</p>
+          </div>
+          <div class="lot__altitude">
+            <span class="lot__bar" aria-hidden="true"></span>
+            <span class="lot__meters">1.740 msnm</span>
+          </div>
+          <p class="lot__process">Lavado, Caturra</p>
+          <p class="lot__notes"><em>Panela, mandarina, cacao</em></p>
+          <div class="lot__buy">
+            <span class="lot__price">$14.500</span>
+            <button class="btn btn--line btn--sm" type="button" data-reserve="Huila, Colombia">Reservar</button>
+          </div>
+        </li>
+        <li class="lot" style="--alt: 2100">
+          <div class="lot__origin">
+            <h2>Guji, Etiopía</h2>
+            <p>Cooperativa Hambela</p>
+          </div>
+          <div class="lot__altitude">
+            <span class="lot__bar" aria-hidden="true"></span>
+            <span class="lot__meters">2.100 msnm</span>
+          </div>
+          <p class="lot__process">Natural, Heirloom</p>
+          <p class="lot__notes"><em>Frutilla, jazmín, té negro</em></p>
+          <div class="lot__buy">
+            <span class="lot__price">$17.800</span>
+            <button class="btn btn--line btn--sm" type="button" data-reserve="Guji, Etiopía">Reservar</button>
+          </div>
+        </li>
+        <li class="lot" style="--alt: 1850">
+          <div class="lot__origin">
+            <h2>Cajamarca, Perú</h2>
+            <p>Familia Huamán</p>
+          </div>
+          <div class="lot__altitude">
+            <span class="lot__bar" aria-hidden="true"></span>
+            <span class="lot__meters">1.850 msnm</span>
+          </div>
+          <p class="lot__process">Honey, Bourbon</p>
+          <p class="lot__notes"><em>Durazno, miel, almendra</em></p>
+          <div class="lot__buy">
+            <span class="lot__price">$15.200</span>
+            <button class="btn btn--line btn--sm" type="button" data-reserve="Cajamarca, Perú">Reservar</button>
+          </div>
+        </li>
+        <li class="lot" style="--alt: 1500">
+          <div class="lot__origin">
+            <h2>Santa Bárbara, Honduras</h2>
+            <p>Finca Las Moras</p>
+          </div>
+          <div class="lot__altitude">
+            <span class="lot__bar" aria-hidden="true"></span>
+            <span class="lot__meters">1.500 msnm</span>
+          </div>
+          <p class="lot__process">Lavado, Pacas</p>
+          <p class="lot__notes"><em>Caramelo, manzana roja, nuez</em></p>
+          <div class="lot__buy">
+            <span class="lot__price">$13.900</span>
+            <button class="btn btn--line btn--sm" type="button" data-reserve="Santa Bárbara, Honduras">Reservar</button>
+          </div>
+        </li>
+      </ul>
+      <p class="lots__note">Precios por bolsa de 250 g en grano. Si nos avisás, te lo molemos para tu método. Las reservas se retiran en el local hasta 7 días después.</p>
+    </section>
+
+    <nav class="next" aria-label="Página siguiente">
+      <a class="next__link" href="receta.html">
+        <span class="next__label">Ya elegiste tu café</span>
+        <span class="next__title">Armá tu receta en casa</span>
+      </a>
+    </nav>
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="footer">
+    <div class="footer__inner">
+      <p class="footer__brand">Altura</p>
+      <address class="footer__visit">
+        <strong>Gorriti 4870, Palermo</strong>
+        Lunes a viernes de 8 a 19 h. Sábados de 9 a 20 h. Domingos de 9 a 14 h.<br>
+        <a href="visitanos.html">Cómo llegar</a>
+      </address>
+      <ul class="footer__links" role="list">
+        <li><a href="https://instagram.com/" target="_blank" rel="noopener">Instagram</a></li>
+        <li><a href="mailto:hola@alturacafe.com.ar">hola@alturacafe.com.ar</a></li>
+      </ul>
+      <p class="footer__credit">Proyecto de portfolio. Diseño y desarrollo: <a href="https://estudiozou.netlify.app/" target="_blank" rel="noopener">Estudio Zou</a></p>
+    </div>
+  </footer>
+
+  <div class="toast" role="status" aria-live="polite" data-toast></div>
+</body>
+</html>

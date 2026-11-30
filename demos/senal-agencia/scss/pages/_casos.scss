@@ -1,0 +1,77 @@
+// Casos: foto, qué hicimos y el resultado medible
+@use "../abstracts" as *;
+
+.cases__list {
+  border-top: 2px solid color(ink);
+}
+
+.case {
+  display: grid;
+  grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.3fr) minmax(0, 0.9fr);
+  gap: 1.5rem 3rem;
+  align-items: center;
+  padding-block: 2.5rem;
+  border-bottom: 1px solid color(line);
+
+  @include respond(lg) {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.4fr);
+
+    .case__metrics {
+      grid-column: 2;
+    }
+  }
+
+  @include respond(md) {
+    grid-template-columns: 1fr;
+
+    .case__metrics {
+      grid-column: auto;
+    }
+  }
+
+  &__img {
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    border-radius: $radius;
+    background: color(line);
+  }
+
+  &__client {
+    font-weight: 600;
+    color: color(cobalt);
+  }
+
+  &__headline {
+    margin-top: 0.5rem;
+    font-size: clamp(#{fs(lg)}, 2.8vw, #{fs(xl)});
+    line-height: 1;
+  }
+
+  &__what {
+    margin-top: 0.9rem;
+    color: color(ink-soft);
+  }
+
+  &__metrics {
+    display: grid;
+    gap: 1.25rem;
+
+    div {
+      padding-left: 1rem;
+      border-left: 3px solid color(lilac);
+    }
+
+    dt {
+      font-size: fs(sm);
+      color: color(ink-soft);
+    }
+
+    dd {
+      font-family: font(display);
+      font-size: clamp(#{fs(xl)}, 4vw, #{fs("2xl")});
+      line-height: 1;
+      color: color(cobalt);
+    }
+  }
+}

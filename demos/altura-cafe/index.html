@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Altura | Café de especialidad en Palermo</title>
+  <meta name="description" content="Cafetería de especialidad y tostadero en Palermo, Buenos Aires. Lotes chicos de Colombia, Etiopía, Perú y Honduras, tostados cada martes.">
+  <meta name="theme-color" content="#dde3d3">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23b3262e'/%3E%3Cpath d='M12 46 28 18l8 14 5-8 11 22z' fill='%23f3f5ee'/%3E%3C/svg%3E">
+
+  <!-- Tipografías: Fontshare (un link por familia) -->
+  <link rel="preconnect" href="https://api.fontshare.com" crossorigin>
+  <link rel="stylesheet" href="https://api.fontshare.com/v2/css?f[]=cabinet-grotesk@500,700,800&amp;display=swap">
+  <link rel="stylesheet" href="https://api.fontshare.com/v2/css?f[]=erode@400,401,500&amp;display=swap">
+
+  <!-- Estilos compilados desde scss/main.scss -->
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+  <!-- ================= HEADER ================= -->
+  <header class="header" id="header">
+    <div class="header__inner">
+      <a class="logo" href="index.html" aria-label="Altura, ir al inicio" aria-current="page">
+        <svg class="logo__mark" viewBox="0 0 40 24" aria-hidden="true"><path d="M1 23 14 3l7 10 5-6 13 16z"/></svg>
+        <span class="logo__word">Altura</span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav">
+        <span class="nav-toggle__bar"></span>
+        <span class="visually-hidden">Abrir menú</span>
+      </button>
+
+      <nav class="nav" id="nav" aria-label="Principal">
+        <ul class="nav__list" role="list">
+          <li><a class="nav__link" href="pages/lotes.html">Café en grano</a></li>
+          <li><a class="nav__link" href="pages/receta.html">Receta en casa</a></li>
+          <li><a class="nav__link" href="pages/carta.html">Carta</a></li>
+          <li><a class="nav__link" href="pages/visitanos.html">Visitanos</a></li>
+        </ul>
+        <a class="reserved" href="pages/lotes.html">
+          Tus reservas <span class="reserved__count" data-reserved-count>0</span>
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido">
+
+    <!-- ================= HERO ================= -->
+    <section class="hero" aria-labelledby="hero-title">
+      <svg class="hero__contours" viewBox="0 0 800 600" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+        <path d="M402 300c0-30 40-48 76-40s60 40 44 70-64 42-92 30-28-34-28-60z"/>
+        <path d="M370 296c-4-60 70-96 132-80s104 76 78 132-108 82-158 60-48-56-52-112z"/>
+        <path d="M336 290c-10-92 100-150 196-124s156 116 116 200-164 124-240 92-64-84-72-168z"/>
+        <path d="M296 284c-14-126 136-206 262-170s204 158 152 270-218 168-318 124-82-112-96-224z"/>
+        <path d="M252 276c-20-162 172-262 330-216s254 202 186 342-272 212-398 156-98-120-118-282z"/>
+        <path d="M204 266c-24-200 210-320 400-264s304 246 222 416-326 256-478 188-120-140-144-340z"/>
+        <path d="M150 254c-30-240 250-380 474-312s356 290 258 490-382 302-562 220-140-158-170-398z"/>
+      </svg>
+
+      <div class="hero__inner">
+        <div class="hero__copy">
+          <h1 class="hero__title" id="hero-title">Café de altura, tostado cada martes en Palermo.</h1>
+          <p class="hero__lead">Compramos lotes chicos a productores de Colombia, Etiopía, Perú y Honduras. Los tostamos acá mismo y te los servimos en la barra, o te los llevás en grano.</p>
+          <div class="hero__actions">
+            <a class="btn btn--solid" href="pages/carta.html">Ver la carta</a>
+            <a class="btn btn--ghost" href="pages/lotes.html">Reservar café en grano</a>
+          </div>
+        </div>
+
+        <div class="hero__visual">
+          <img class="hero__photo" src="https://images.unsplash.com/photo-1442512595331-e89e73853f31?w=1100&q=75&auto=format&fit=crop" alt="Café filtrado en una cafetera de vidrio" width="1100" height="1300" fetchpriority="high">
+
+          <article class="ticket" aria-labelledby="ticket-title">
+            <h2 class="ticket__title" id="ticket-title">Lote de la semana</h2>
+            <p class="ticket__origin">Finca El Mirador<span>Huila, Colombia</span></p>
+            <dl class="ticket__specs">
+              <div><dt>Altitud</dt><dd>1.740 msnm</dd></div>
+              <div><dt>Proceso</dt><dd>Lavado</dd></div>
+              <div><dt>Varietal</dt><dd>Caturra</dd></div>
+              <div><dt>Tostado</dt><dd>Martes 24/11</dd></div>
+            </dl>
+            <p class="ticket__notes"><em>Panela, mandarina y cacao amargo.</em></p>
+            <div class="ticket__foot">
+              <p class="ticket__price">$14.500 <span>los 250 g</span></p>
+              <button class="btn btn--cherry btn--sm" type="button" data-reserve="Huila, Colombia">Reservar 250 g</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= GALERÍA ================= -->
+    <section class="gallery" aria-labelledby="gallery-title">
+      <div class="gallery__head">
+        <h2 id="gallery-title">Adentro de Altura</h2>
+        <p>Tocá una foto para verla en grande.</p>
+      </div>
+
+      <ul class="gallery__grid" role="list" data-gallery>
+        <li class="gallery__item">
+          <button class="gallery__open" type="button" data-full="https://images.unsplash.com/photo-1447933601403-0c6688de566e?w=1600&q=80&auto=format">
+            <img src="https://images.unsplash.com/photo-1447933601403-0c6688de566e?w=900&q=70&auto=format&fit=crop" alt="Granos de café recién tostados" width="900" height="900" loading="lazy">
+            <span class="gallery__caption">El tueste de los martes</span>
+          </button>
+        </li>
+        <li class="gallery__item">
+          <button class="gallery__open" type="button" data-full="https://images.unsplash.com/photo-1453614512568-c4024d13c247?w=1600&q=80&auto=format">
+            <img src="https://images.unsplash.com/photo-1453614512568-c4024d13c247?w=900&q=70&auto=format&fit=crop" alt="Barra de la cafetería con máquina de espresso y lámparas colgantes" width="900" height="600" loading="lazy">
+            <span class="gallery__caption">La barra</span>
+          </button>
+        </li>
+        <li class="gallery__item">
+          <button class="gallery__open" type="button" data-full="https://images.unsplash.com/photo-1511920170033-f8396924c348?w=1600&q=80&auto=format">
+            <img src="https://images.unsplash.com/photo-1511920170033-f8396924c348?w=700&q=70&auto=format&fit=crop" alt="Portafiltros con café molido, granos y un latte" width="700" height="500" loading="lazy">
+            <span class="gallery__caption">Del grano a la taza</span>
+          </button>
+        </li>
+        <li class="gallery__item">
+          <button class="gallery__open" type="button" data-full="https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?w=1600&q=80&auto=format">
+            <img src="https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?w=500&q=70&auto=format&fit=crop" alt="Taza de café negro vista desde arriba" width="500" height="500" loading="lazy">
+            <span class="gallery__caption">Filtrado</span>
+          </button>
+        </li>
+        <li class="gallery__item">
+          <button class="gallery__open" type="button" data-full="https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=1600&q=80&auto=format">
+            <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=900&q=70&auto=format&fit=crop" alt="Dos cafés con arte latte entre plantas" width="900" height="600" loading="lazy">
+            <span class="gallery__caption">Flat white con leche de tambo</span>
+          </button>
+        </li>
+        <li class="gallery__item">
+          <button class="gallery__open" type="button" data-full="https://images.unsplash.com/photo-1554118811-1e0d58224f24?w=1600&q=80&auto=format">
+            <img src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?w=900&q=70&auto=format&fit=crop" alt="Salón luminoso con mesas, sillas y plantas" width="900" height="600" loading="lazy">
+            <span class="gallery__caption">El salón, sobre Gorriti</span>
+          </button>
+        </li>
+      </ul>
+    </section>
+  </main>
+
+  <!-- Visor de la galería -->
+  <dialog class="lightbox" id="lightbox" aria-label="Foto ampliada">
+    <img class="lightbox__img" src="" alt="">
+    <div class="lightbox__bar">
+      <p class="lightbox__caption" data-lightbox-caption></p>
+      <div class="lightbox__controls">
+        <button class="lightbox__btn" type="button" data-lightbox="prev" aria-label="Foto anterior">Anterior</button>
+        <button class="lightbox__btn" type="button" data-lightbox="next" aria-label="Foto siguiente">Siguiente</button>
+        <button class="lightbox__btn" type="button" data-lightbox="close">Cerrar</button>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="footer">
+    <div class="footer__inner">
+      <p class="footer__brand">Altura</p>
+      <address class="footer__visit">
+        <strong>Gorriti 4870, Palermo</strong>
+        Lunes a viernes de 8 a 19 h. Sábados de 9 a 20 h. Domingos de 9 a 14 h.<br>
+        <a href="pages/visitanos.html">Cómo llegar</a>
+      </address>
+      <ul class="footer__links" role="list">
+        <li><a href="https://instagram.com/" target="_blank" rel="noopener">Instagram</a></li>
+        <li><a href="mailto:hola@alturacafe.com.ar">hola@alturacafe.com.ar</a></li>
+      </ul>
+      <p class="footer__credit">Proyecto de portfolio. Diseño y desarrollo: <a href="https://estudiozou.netlify.app/" target="_blank" rel="noopener">Estudio Zou</a></p>
+    </div>
+  </footer>
+
+  <div class="toast" role="status" aria-live="polite" data-toast></div>
+</body>
+</html>

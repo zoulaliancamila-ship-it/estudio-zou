@@ -1,0 +1,87 @@
+// Pestañas de la carta y chips del calculador
+@use "../abstracts" as *;
+
+.tabs {
+  @include flex(center, flex-start, 0.5rem);
+  flex-wrap: wrap;
+  margin-bottom: 1.5rem;
+
+  &__tab {
+    min-height: 2.75rem;
+    padding: 0.5rem 1.1rem;
+    border: 2px solid color(roast);
+    border-radius: 999px;
+    font-family: font(display);
+    font-weight: 700;
+    transition: background-color 0.2s $ease, color 0.2s $ease;
+    @include focus-ring;
+
+    &[aria-selected="true"] {
+      background: color(roast);
+      color: color(paper);
+    }
+
+    &:hover:not([aria-selected="true"]) {
+      background: color(sage-deep);
+    }
+  }
+}
+
+// Chip = radio con apariencia de botón
+.chip {
+  position: relative;
+
+  input {
+    position: absolute;
+    opacity: 0;
+    inset: 0;
+  }
+
+  span {
+    display: inline-flex;
+    align-items: center;
+    min-height: 2.75rem;
+    padding: 0.45rem 1rem;
+    border: 2px solid color(roast);
+    border-radius: 999px;
+    font-family: font(display);
+    font-weight: 700;
+    cursor: pointer;
+    transition: background-color 0.2s $ease, color 0.2s $ease;
+  }
+
+  input:checked + span {
+    background: color(cherry);
+    border-color: color(cherry);
+    color: color(paper);
+  }
+
+  input:focus-visible + span {
+    outline: 2px solid color(roast);
+    outline-offset: 3px;
+  }
+}
+
+// Toast de confirmación
+.toast {
+  position: fixed;
+  left: 50%;
+  bottom: 1.25rem;
+  z-index: 60;
+  max-width: calc(100% - 2rem);
+  padding: 0.85rem 1.25rem;
+  border-radius: $radius-sm;
+  background: color(roast);
+  color: color(paper);
+  font-size: fs(sm);
+  transform: translate(-50%, 150%);
+  transition: transform 0.35s $ease;
+
+  &.is-visible {
+    transform: translate(-50%, 0);
+  }
+
+  &:empty {
+    visibility: hidden;
+  }
+}

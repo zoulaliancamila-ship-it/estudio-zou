@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Receta en casa | Altura</title>
+  <meta name="description" content="Calculá cuánto café y cuánta agua usar para V60, Chemex, prensa francesa o Aeropress, y cómo molerlo.">
+  <meta name="theme-color" content="#dde3d3">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23b3262e'/%3E%3Cpath d='M12 46 28 18l8 14 5-8 11 22z' fill='%23f3f5ee'/%3E%3C/svg%3E">
+
+  <!-- Tipografías: Fontshare (un link por familia) -->
+  <link rel="preconnect" href="https://api.fontshare.com" crossorigin>
+  <link rel="stylesheet" href="https://api.fontshare.com/v2/css?f[]=cabinet-grotesk@500,700,800&amp;display=swap">
+  <link rel="stylesheet" href="https://api.fontshare.com/v2/css?f[]=erode@400,401,500&amp;display=swap">
+
+  <!-- Estilos compilados desde scss/main.scss -->
+  <link rel="stylesheet" href="../css/styles.css">
+  <script src="../js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+  <!-- ================= HEADER ================= -->
+  <header class="header" id="header">
+    <div class="header__inner">
+      <a class="logo" href="../index.html" aria-label="Altura, ir al inicio">
+        <svg class="logo__mark" viewBox="0 0 40 24" aria-hidden="true"><path d="M1 23 14 3l7 10 5-6 13 16z"/></svg>
+        <span class="logo__word">Altura</span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav">
+        <span class="nav-toggle__bar"></span>
+        <span class="visually-hidden">Abrir menú</span>
+      </button>
+
+      <nav class="nav" id="nav" aria-label="Principal">
+        <ul class="nav__list" role="list">
+          <li><a class="nav__link" href="lotes.html">Café en grano</a></li>
+          <li><a class="nav__link" href="receta.html" aria-current="page">Receta en casa</a></li>
+          <li><a class="nav__link" href="carta.html">Carta</a></li>
+          <li><a class="nav__link" href="visitanos.html">Visitanos</a></li>
+        </ul>
+        <a class="reserved" href="lotes.html">
+          Tus reservas <span class="reserved__count" data-reserved-count>0</span>
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido">
+    <header class="page-head">
+      <h1 class="page-head__title">Tu receta para casa</h1>
+      <p class="page-head__lead">Elegí cómo lo preparás y cuántas tazas querés. Te decimos cuánto café pesar, cuánta agua usar y cómo molerlo.</p>
+    </header>
+
+    <section class="section recipe" aria-label="Calculador de receta">
+      <div class="recipe__grid">
+        <form class="calc" id="calc" aria-describedby="calc-help">
+          <fieldset class="calc__methods">
+            <legend class="calc__legend">Método</legend>
+            <label class="chip"><input type="radio" name="method" value="v60" checked><span>V60</span></label>
+            <label class="chip"><input type="radio" name="method" value="chemex"><span>Chemex</span></label>
+            <label class="chip"><input type="radio" name="method" value="prensa"><span>Prensa francesa</span></label>
+            <label class="chip"><input type="radio" name="method" value="aeropress"><span>Aeropress</span></label>
+          </fieldset>
+
+          <div class="calc__cups">
+            <label class="calc__legend" for="cups">Tazas <output id="cups-out" for="cups">2</output></label>
+            <input class="range" type="range" id="cups" name="cups" min="1" max="6" value="2">
+            <p class="calc__help" id="calc-help">Cada taza son 200 ml.</p>
+          </div>
+
+          <dl class="calc__result" aria-live="polite">
+            <div class="calc__stat"><dt>Café</dt><dd><span data-out="coffee">25</span> g</dd></div>
+            <div class="calc__stat"><dt>Agua</dt><dd><span data-out="water">400</span> ml</dd></div>
+            <div class="calc__stat calc__stat--wide"><dt>Molienda</dt><dd data-out="grind">Media fina</dd></div>
+            <div class="calc__stat"><dt>Agua a</dt><dd><span data-out="temp">94</span> °C</dd></div>
+            <div class="calc__stat"><dt>Tiempo</dt><dd><span data-out="time">2:45</span> min</dd></div>
+          </dl>
+        </form>
+
+        <div class="recipe__intro">
+          <img class="recipe__photo" src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=900&q=70&auto=format&fit=crop" alt="Cuatro personas brindando con tazas de café con arte latte" width="900" height="600" loading="lazy">
+
+          <div class="tips">
+            <h2>Paso a paso</h2>
+            <ol class="tips__list">
+              <li>Calentá el agua y pesá el café con la cantidad que te marca el calculador.</li>
+              <li>Molé justo antes de preparar: el café molido pierde aroma en minutos.</li>
+              <li>Mojá todo el café con el doble de su peso en agua y esperá 30 segundos.</li>
+              <li>Verté el resto del agua de a poco, en círculos, hasta llegar al total.</li>
+              <li>Si sale amargo, molé más grueso. Si sale ácido, molé más fino.</li>
+            </ol>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <nav class="next" aria-label="Página siguiente">
+      <a class="next__link" href="carta.html">
+        <span class="next__label">¿Preferís que lo preparemos nosotros?</span>
+        <span class="next__title">Ver la carta</span>
+      </a>
+    </nav>
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="footer">
+    <div class="footer__inner">
+      <p class="footer__brand">Altura</p>
+      <address class="footer__visit">
+        <strong>Gorriti 4870, Palermo</strong>
+        Lunes a viernes de 8 a 19 h. Sábados de 9 a 20 h. Domingos de 9 a 14 h.<br>
+        <a href="visitanos.html">Cómo llegar</a>
+      </address>
+      <ul class="footer__links" role="list">
+        <li><a href="https://instagram.com/" target="_blank" rel="noopener">Instagram</a></li>
+        <li><a href="mailto:hola@alturacafe.com.ar">hola@alturacafe.com.ar</a></li>
+      </ul>
+      <p class="footer__credit">Proyecto de portfolio. Diseño y desarrollo: <a href="https://estudiozou.netlify.app/" target="_blank" rel="noopener">Estudio Zou</a></p>
+    </div>
+  </footer>
+
+  <div class="toast" role="status" aria-live="polite" data-toast></div>
+</body>
+</html>

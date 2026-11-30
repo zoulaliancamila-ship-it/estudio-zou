@@ -1,0 +1,40 @@
+// =========================================================
+// VARIABLES — Señal, agencia de marketing
+// Cobalto de pantalla encendida + lila de onda, sobre blanco frío.
+// =========================================================
+
+$colors: (
+  "cobalt": #2233ff,      // color de marca, fondos de impacto
+  "cobalt-deep": #1622c4, // hover y bordes sobre cobalto
+  "lilac": #cbb9ff,       // la onda, fondos de sección
+  "snow": #f3f4f7,        // fondo principal
+  "ink": #15152b,         // texto principal
+  "ink-soft": #5d6079,    // texto secundario
+  "line": #d9dbe5         // bordes suaves
+);
+
+$fonts: (
+  "display": ("Tanker", Impact, "Arial Black", sans-serif),
+  "text": ("Switzer", "Helvetica Neue", Arial, sans-serif)
+);
+
+// Escala tipográfica (razón 1.25, base 17px)
+$type-scale: (
+  "sm": 0.875rem,
+  "base": 1.0625rem,
+  "md": 1.3rem,
+  "lg": 1.65rem,
+  "xl": 2.2rem,
+  "2xl": 3rem
+);
+
+$breakpoints: (
+  "lg": 1080px,
+  "md": 820px,
+  "sm": 560px
+);
+
+$container: 1280px;
+$gutter: clamp(1rem, 4vw, 2.5rem);
+$radius: 14px;
+$ease: cubic-bezier(0.2, 0.9, 0.1, 1);

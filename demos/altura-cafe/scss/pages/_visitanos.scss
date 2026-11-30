@@ -1,0 +1,96 @@
+// Visitanos: foto + dirección + horarios con estado "abierto ahora"
+@use "../abstracts" as *;
+
+.visit {
+  &__grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr);
+    gap: clamp(2rem, 5vw, 4rem);
+    align-items: center;
+
+    @include respond(md) {
+      grid-template-columns: 1fr;
+    }
+  }
+
+  &__photo {
+    width: 100%;
+    aspect-ratio: 11 / 8;
+    object-fit: cover;
+    border-radius: $radius-lg;
+    background: color(sage-deep);
+  }
+
+  &__status {
+    @include flex(center, flex-start, 0.6rem);
+    margin-top: 1rem;
+    font-family: font(display);
+    font-weight: 700;
+
+    &::before {
+      content: "";
+      flex: none;
+      width: 0.7rem;
+      height: 0.7rem;
+      border-radius: 50%;
+      background: color(roast-soft);
+    }
+
+    &.is-open::before {
+      background: color(bean);
+      box-shadow: 0 0 0 4px rgba(85, 97, 47, 0.25);
+    }
+
+    &.is-closed::before {
+      background: color(cherry);
+    }
+  }
+
+  &__address {
+    margin-top: 1.5rem;
+    font-style: normal;
+    font-size: fs(md);
+    line-height: 1.4;
+  }
+
+  &__actions {
+    @include flex(center, flex-start, 0.75rem);
+    flex-wrap: wrap;
+    margin-top: 2rem;
+  }
+}
+
+.hours {
+  width: 100%;
+  margin-top: 1.5rem;
+  border-collapse: collapse;
+
+  th,
+  td {
+    padding: 0.7rem 0;
+    border-bottom: 1px solid color(sage-deep);
+    text-align: left;
+  }
+
+  th {
+    font-weight: 400;
+  }
+
+  td {
+    text-align: right;
+    font-family: font(display);
+    font-weight: 700;
+  }
+
+  // Fila del día de hoy (la marca el JS)
+  .is-today {
+    th,
+    td {
+      color: color(cherry);
+    }
+
+    th {
+      font-weight: 500;
+    }
+  }
+}

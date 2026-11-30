@@ -1,0 +1,148 @@
+// Campos de formulario, selects, range y toggle
+@use "../abstracts" as *;
+
+.field {
+  display: grid;
+  gap: 0.4rem;
+
+  &__label {
+    @include spec-text;
+    color: color(ink-soft);
+
+    output {
+      color: color(ink);
+    }
+  }
+
+  &__optional {
+    font-weight: 400;
+  }
+
+  &__control {
+    width: 100%;
+    min-height: 3rem;
+    padding: 0.7rem 0;
+    border: 0;
+    border-bottom: 1px solid color(travertine);
+    border-radius: 0;
+    background: transparent;
+    font-size: fs(base);
+    transition: border-color 0.3s $ease;
+
+    &:hover {
+      border-color: color(ink-soft);
+    }
+
+    &:focus-visible {
+      outline: none;
+      border-color: color(bronze);
+      box-shadow: 0 1px 0 color(bronze);
+    }
+
+    &[aria-invalid="true"] {
+      border-color: #a3362a;
+    }
+  }
+
+  select.field__control {
+    appearance: none;
+    padding-right: 1.5rem;
+    background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' stroke='%235b605c' fill='none' stroke-width='1.4'/%3E%3C/svg%3E") right center / 12px no-repeat;
+    cursor: pointer;
+  }
+
+  textarea.field__control {
+    resize: vertical;
+    min-height: 6rem;
+  }
+
+  &__error {
+    min-height: 1.2em;
+    font-size: fs(xs);
+    color: #a3362a;
+  }
+}
+
+.range {
+  width: 100%;
+  height: 3rem;
+  appearance: none;
+  background: transparent;
+  cursor: pointer;
+
+  &::-webkit-slider-runnable-track {
+    height: 1px;
+    background: color(ink-soft);
+  }
+
+  &::-moz-range-track {
+    height: 1px;
+    background: color(ink-soft);
+  }
+
+  &::-webkit-slider-thumb {
+    appearance: none;
+    width: 1.1rem;
+    height: 1.1rem;
+    margin-top: -0.55rem;
+    border-radius: 50%;
+    background: color(bronze);
+  }
+
+  &::-moz-range-thumb {
+    width: 1.1rem;
+    height: 1.1rem;
+    border: 0;
+    border-radius: 50%;
+    background: color(bronze);
+  }
+
+  &:focus-visible {
+    outline: 1px solid color(bronze);
+    outline-offset: 2px;
+  }
+}
+
+// Checkbox con forma de interruptor
+.toggle {
+  @include flex(center, flex-start, 0.7rem);
+  @include spec-text;
+  cursor: pointer;
+
+  input {
+    appearance: none;
+    flex: none;
+    position: relative;
+    width: 2.5rem;
+    height: 1.4rem;
+    border: 1px solid color(ink-soft);
+    border-radius: 999px;
+    cursor: pointer;
+    transition: background-color 0.3s $ease;
+
+    &::after {
+      content: "";
+      position: absolute;
+      top: 50%;
+      left: 3px;
+      width: 0.9rem;
+      height: 0.9rem;
+      border-radius: 50%;
+      background: color(ink-soft);
+      transform: translateY(-50%);
+      transition: transform 0.3s $ease, background-color 0.3s $ease;
+    }
+
+    &:checked {
+      background: color(slate);
+      border-color: color(slate);
+
+      &::after {
+        background: color(bronze-light);
+        transform: translate(1.05rem, -50%);
+      }
+    }
+
+    @include focus-ring;
+  }
+}

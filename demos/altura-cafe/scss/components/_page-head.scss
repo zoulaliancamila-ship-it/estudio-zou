@@ -1,0 +1,33 @@
+// Encabezado de las páginas internas (h1 + bajada)
+@use "../abstracts" as *;
+
+.page-head {
+  @include container;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 1rem 3rem;
+  align-items: end;
+  padding-block: clamp(3rem, 7vw, 5.5rem) clamp(2rem, 4vw, 3rem);
+  border-bottom: 2px solid color(roast);
+
+  @include respond(md) {
+    grid-template-columns: 1fr;
+  }
+
+  &__title {
+    font-size: clamp(2.6rem, 7vw, 5.2rem);
+    line-height: 0.95;
+    letter-spacing: -0.035em;
+  }
+
+  &__lead {
+    font-size: fs(md);
+    line-height: 1.45;
+    color: color(roast-soft);
+  }
+}
+
+// La sección que sigue al encabezado no necesita tanto aire arriba
+.page-head + .section {
+  padding-top: clamp(2rem, 5vw, 3.5rem);
+}

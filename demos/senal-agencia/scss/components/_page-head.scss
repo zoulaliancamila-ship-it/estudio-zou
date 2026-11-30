@@ -1,0 +1,31 @@
+// Encabezado de las páginas internas: banda cobalto con titular de cartel
+@use "../abstracts" as *;
+
+.page-head {
+  background: color(cobalt);
+  color: color(snow);
+
+  &__inner {
+    @include container;
+    display: grid;
+    grid-template-columns: minmax(0, 1.2fr) minmax(0, 0.8fr);
+    gap: 1.25rem 3rem;
+    align-items: end;
+    padding-block: clamp(3rem, 8vw, 6rem) clamp(2.5rem, 5vw, 4rem);
+
+    @include respond(md) {
+      grid-template-columns: 1fr;
+    }
+  }
+
+  &__title {
+    font-size: clamp(3rem, 9vw, 7.5rem);
+    line-height: 0.92;
+  }
+
+  &__lead {
+    font-size: fs(md);
+    line-height: 1.45;
+    color: rgba(243, 244, 247, 0.9);
+  }
+}

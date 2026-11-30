@@ -1,0 +1,42 @@
+// =========================================================
+// VARIABLES — Lindero, propiedades de autor
+// Paleta de materiales nobles: pizarra, travertino, bronce y hueso.
+// =========================================================
+
+$colors: (
+  "bone": #f6f5f1,        // fondo principal
+  "travertine": #d6cec1,  // bordes, superficies secundarias
+  "stone": #ebe7df,       // fondos alternativos
+  "slate": #2e3430,       // secciones oscuras
+  "ink": #1e2320,         // texto principal
+  "ink-soft": #5b605c,    // texto secundario
+  "bronze": #8c6a43,      // acento
+  "bronze-light": #c9a77c // acento sobre fondo oscuro
+);
+
+$fonts: (
+  "display": ("Boska", "Times New Roman", serif),
+  "text": ("General Sans", "Helvetica Neue", Arial, sans-serif)
+);
+
+// Escala tipográfica (razón 1.333, base 16px)
+$type-scale: (
+  "xs": 0.8125rem,
+  "sm": 0.9rem,
+  "base": 1rem,
+  "md": 1.333rem,
+  "lg": 1.777rem,
+  "xl": 2.369rem,
+  "2xl": 3.157rem
+);
+
+$breakpoints: (
+  "lg": 1080px,
+  "md": 820px,
+  "sm": 560px
+);
+
+$container: 1320px;
+$gutter: clamp(1rem, 4vw, 3rem);
+$radius: 2px;
+$ease: cubic-bezier(0.16, 1, 0.3, 1);

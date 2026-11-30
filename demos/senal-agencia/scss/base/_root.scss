@@ -1,0 +1,13 @@
+// Variables CSS generadas desde los mapas de Sass
+@use "../abstracts" as *;
+
+:root {
+  @each $name, $value in $colors {
+    --#{$name}: #{$value};
+  }
+  @each $name, $stack in $fonts {
+    --font-#{$name}: #{$stack};
+  }
+  --gutter: #{$gutter};
+  --header-h: 5rem;
+}

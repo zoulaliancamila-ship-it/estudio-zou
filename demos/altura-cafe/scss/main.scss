@@ -1,0 +1,43 @@
+// =========================================================
+// ALTURA, CAFÉ DE ESPECIALIDAD — Hoja de estilos principal
+// Compila a css/styles.css  ->  npm run build:css
+// Una sola hoja para todo el sitio: index.html y pages/*.html
+//
+//   abstracts/  variables, funciones y mixins (no generan CSS)
+//   base/       variables CSS, reset y tipografía
+//   components/ piezas reutilizables (botones, ticket, pestañas,
+//               galería, encabezado de página, enlace "siguiente")
+//   layout/     header, secciones y footer (iguales en todo el sitio)
+//   pages/      un archivo por página, con lo que solo usa esa página
+//   utilities/  accesibilidad
+// =========================================================
+
+// Base
+@use "base/root";
+@use "base/reset";
+@use "base/typography";
+
+// Componentes
+@use "components/button";
+@use "components/ticket";
+@use "components/tabs";
+@use "components/gallery";
+@use "components/page-head";
+@use "components/next";
+
+// Layout
+@use "layout/header";
+@use "layout/section";
+
+// Páginas
+@use "pages/inicio";      // index.html
+@use "pages/lotes";       // pages/lotes.html
+@use "pages/receta";      // pages/receta.html
+@use "pages/carta";       // pages/carta.html
+@use "pages/visitanos";   // pages/visitanos.html
+
+// Layout final
+@use "layout/footer";
+
+// Utilidades
+@use "utilities/accessibility";

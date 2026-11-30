@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Servicios | Señal</title>
+  <meta name="description" content="Pauta en Meta y Google, SEO, landing pages, contenido, email marketing y automatizaciones, en el orden en que tu negocio los necesita.">
+  <meta name="theme-color" content="#2233ff">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%232233ff'/%3E%3Cpath d='M8 32c6-14 10-14 16 0s10 14 16 0 10-14 16 0' stroke='%23cbb9ff' stroke-width='5' fill='none' stroke-linecap='round'/%3E%3C/svg%3E">
+
+  <!-- Tipografías: Fontshare (un link por familia) -->
+  <link rel="preconnect" href="https://api.fontshare.com" crossorigin>
+  <link rel="stylesheet" href="https://api.fontshare.com/v2/css?f[]=tanker@400&amp;display=swap">
+  <link rel="stylesheet" href="https://api.fontshare.com/v2/css?f[]=switzer@400,500,600&amp;display=swap">
+
+  <!-- Estilos compilados desde scss/main.scss -->
+  <link rel="stylesheet" href="../css/styles.css">
+  <script src="../js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+  <!-- ================= HEADER ================= -->
+  <header class="header" id="header">
+    <div class="header__inner">
+      <a class="logo" href="../index.html" aria-label="Señal, ir al inicio">Señal</a>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav">
+        <span class="nav-toggle__bar"></span>
+        <span class="visually-hidden">Abrir menú</span>
+      </button>
+
+      <nav class="nav" id="nav" aria-label="Principal">
+        <ul class="nav__list" role="list">
+          <li><a class="nav__link" href="servicios.html" aria-current="page">Servicios</a></li>
+          <li><a class="nav__link" href="casos.html">Casos</a></li>
+          <li><a class="nav__link" href="diagnostico.html">Diagnóstico</a></li>
+        </ul>
+        <a class="btn btn--light btn--sm" href="contacto.html">Agendar una llamada</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido">
+    <header class="page-head">
+      <div class="page-head__inner">
+        <h1 class="page-head__title">Tres trabajos, en este orden</h1>
+        <p class="page-head__lead">Primero conseguimos que te encuentren, después que te elijan y por último que vuelvan. Empezamos por la etapa donde hoy perdés más clientes.</p>
+      </div>
+    </header>
+
+    <section class="services" aria-label="Servicios por etapa">
+      <div class="services__inner">
+        <ol class="funnel" role="list">
+          <li class="funnel__item">
+            <span class="funnel__step" aria-hidden="true">1</span>
+            <h2 class="funnel__name">Que te encuentren</h2>
+            <p class="funnel__desc">Campañas en Meta y Google, SEO y perfil de negocio. Llevamos gente que ya está buscando lo que vendés.</p>
+            <ul class="funnel__tags" role="list">
+              <li>Meta Ads</li><li>Google Ads</li><li>SEO</li>
+            </ul>
+          </li>
+          <li class="funnel__item">
+            <span class="funnel__step" aria-hidden="true">2</span>
+            <h2 class="funnel__name">Que te elijan</h2>
+            <p class="funnel__desc">Landing pages, contenido para redes y pruebas A/B. Hacemos que quien llega entienda por qué comprarte a vos.</p>
+            <ul class="funnel__tags" role="list">
+              <li>Landing pages</li><li>Contenido</li><li>A/B testing</li>
+            </ul>
+          </li>
+          <li class="funnel__item">
+            <span class="funnel__step" aria-hidden="true">3</span>
+            <h2 class="funnel__name">Que vuelvan</h2>
+            <p class="funnel__desc">Email marketing, WhatsApp y automatizaciones. Convertimos una primera compra en un cliente que repite.</p>
+            <ul class="funnel__tags" role="list">
+              <li>Email</li><li>WhatsApp</li><li>CRM</li>
+            </ul>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <nav class="next" aria-label="Página siguiente">
+      <a class="next__link" href="casos.html">
+        <span class="next__label">Qué pasó cuando lo aplicamos</span>
+        <span class="next__title">Ver casos</span>
+      </a>
+    </nav>
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="footer">
+    <div class="footer__inner">
+      <p class="footer__brand">Señal</p>
+      <ul class="footer__links" role="list">
+        <li><a href="contacto.html">Contacto</a></li>
+        <li><a href="https://instagram.com/" target="_blank" rel="noopener">Instagram</a></li>
+        <li><a href="https://linkedin.com/" target="_blank" rel="noopener">LinkedIn</a></li>
+      </ul>
+      <p class="footer__credit">Proyecto de portfolio con marcas y resultados ficticios. Diseño y desarrollo: <a href="https://estudiozou.netlify.app/" target="_blank" rel="noopener">Estudio Zou</a></p>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,121 @@
+// Hero: curvas de nivel (la altura de la finca) + foto + ticket del lote
+@use "sass:math";
+@use "../abstracts" as *;
+
+.hero {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  padding-block: clamp(2.5rem, 6vw, 5rem) clamp(4rem, 8vw, 6.5rem);
+
+  // Curvas de nivel: se dibujan una sola vez al cargar
+  &__contours {
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    width: 100%;
+    height: 100%;
+    fill: none;
+    stroke: color(sage-deep);
+    stroke-width: 1.5;
+
+    path {
+      stroke-dasharray: 2400;
+      stroke-dashoffset: 2400;
+      animation: draw-contour 2.4s $ease forwards;
+
+      @for $i from 1 through 7 {
+        &:nth-child(#{$i}) {
+          animation-delay: #{math.div($i, 8)}s;
+        }
+      }
+    }
+  }
+
+  &__inner {
+    @include container;
+    display: grid;
+    grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
+    gap: clamp(2rem, 5vw, 4.5rem);
+    align-items: center;
+
+    @include respond(md) {
+      grid-template-columns: 1fr;
+    }
+  }
+
+  &__title {
+    font-size: clamp(2.75rem, 6.4vw, 5.6rem);
+    line-height: 0.94;
+    letter-spacing: -0.035em;
+  }
+
+  &__lead {
+    margin-top: 1.5rem;
+    font-size: fs(md);
+    line-height: 1.5;
+    max-width: 44ch;
+  }
+
+  &__actions {
+    @include flex(center, flex-start, 0.75rem);
+    flex-wrap: wrap;
+    margin-top: 2rem;
+  }
+
+  &__visual {
+    position: relative;
+    padding-bottom: 5rem;
+
+    @include respond(md) {
+      padding-bottom: 0;
+    }
+  }
+
+  &__photo {
+    width: 100%;
+    aspect-ratio: 4 / 5;
+    object-fit: cover;
+    border-radius: 200px 200px $radius-lg $radius-lg; // arco: la forma de una montaña
+    background: color(sage-deep);
+
+    @include respond(md) {
+      aspect-ratio: 4 / 3.4;
+      border-radius: 160px 160px $radius-lg $radius-lg;
+    }
+  }
+
+  .ticket {
+    position: absolute;
+    left: -3.5rem;
+    bottom: 0;
+    animation: ticket-in 0.8s 0.9s $ease both;
+
+    @include respond(lg) {
+      left: -1.5rem;
+    }
+
+    @include respond(md) {
+      position: relative;
+      left: auto;
+      margin: -6rem auto 0;
+    }
+  }
+}
+
+@keyframes draw-contour {
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+@keyframes ticket-in {
+  from {
+    opacity: 0;
+    transform: translateY(1.5rem) rotate(-2deg);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}

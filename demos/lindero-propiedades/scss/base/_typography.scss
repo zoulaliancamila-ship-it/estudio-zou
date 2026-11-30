@@ -1,0 +1,35 @@
+// Tipografía base
+@use "../abstracts" as *;
+
+body {
+  font-family: font(text);
+  font-size: fs(base);
+  line-height: 1.65;
+  color: color(ink);
+  background: color(bone);
+  -webkit-font-smoothing: antialiased;
+}
+
+h1,
+h2,
+h3 {
+  font-family: font(display);
+  font-weight: 300;
+  line-height: 1.02;
+  letter-spacing: -0.015em;
+  text-wrap: balance;
+}
+
+h2 {
+  font-size: clamp(#{fs(xl)}, 5.2vw, 4.4rem);
+}
+
+h3 {
+  font-size: fs(lg);
+  font-weight: 400;
+}
+
+p {
+  max-width: 64ch;
+  text-wrap: pretty;
+}

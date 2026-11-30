@@ -1,0 +1,134 @@
+// Hero a pantalla completa: la casa es la protagonista
+@use "../abstracts" as *;
+
+.hero {
+  position: relative;
+  isolation: isolate;
+  display: flex;
+  min-height: 100vh;
+  min-height: 100svh;
+  overflow: hidden;
+  color: color(bone);
+  background: color(slate);
+
+  &__bg {
+    position: absolute;
+    inset: 0;
+    z-index: -2;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    animation: hero-settle 2.4s $ease both;
+  }
+
+  // Degradé para que el texto se lea sobre cualquier foto
+  &::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    background:
+      linear-gradient(180deg, rgba(30, 35, 32, 0.55) 0%, rgba(30, 35, 32, 0) 30%),
+      linear-gradient(0deg, rgba(30, 35, 32, 0.85) 0%, rgba(30, 35, 32, 0.25) 55%, rgba(30, 35, 32, 0) 75%);
+  }
+
+  &__inner {
+    @include container;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    gap: clamp(2rem, 5vw, 3.5rem);
+    padding-block: calc(var(--header-h) + 3rem) clamp(2rem, 5vw, 3.5rem);
+  }
+
+  &__title {
+    max-width: 15ch;
+    font-size: clamp(2.8rem, 7.4vw, 7.5rem);
+    line-height: 0.98;
+    letter-spacing: -0.025em;
+    animation: hero-title 1.4s 0.3s $ease both;
+  }
+
+  &__bottom {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: 2rem 4rem;
+    align-items: end;
+    padding-top: 1.75rem;
+    border-top: 1px solid rgba(246, 245, 241, 0.35);
+
+    @include respond(md) {
+      grid-template-columns: 1fr;
+    }
+  }
+
+  &__lead {
+    max-width: 44ch;
+    font-size: fs(base);
+    color: rgba(246, 245, 241, 0.88);
+  }
+}
+
+// Propiedad destacada dentro del hero
+.feature {
+  &__title {
+    font-size: fs(lg);
+    font-weight: 400;
+  }
+
+  &__specs {
+    display: grid;
+    grid-template-columns: repeat(4, auto);
+    justify-content: start;
+    gap: 0.75rem 2rem;
+    margin-top: 1rem;
+
+    @include respond(sm) {
+      grid-template-columns: repeat(2, auto);
+    }
+
+    dt {
+      @include spec-text;
+      font-size: fs(xs);
+      color: color(bronze-light);
+    }
+
+    dd {
+      font-weight: 500;
+    }
+  }
+
+  &__link {
+    display: inline-block;
+    margin-top: 1rem;
+    font-size: fs(sm);
+    font-weight: 500;
+    text-underline-offset: 6px;
+    text-decoration-thickness: 1px;
+    @include focus-ring(color(bronze-light));
+
+    &:hover {
+      color: color(bronze-light);
+    }
+  }
+}
+
+@keyframes hero-settle {
+  from {
+    transform: scale(1.08);
+  }
+  to {
+    transform: scale(1);
+  }
+}
+
+@keyframes hero-title {
+  from {
+    opacity: 0;
+    transform: translateY(1.5rem);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}

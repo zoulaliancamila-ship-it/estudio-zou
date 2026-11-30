@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Diagnóstico | Señal</title>
+  <meta name="description" content="Respondé tres preguntas y te decimos por dónde empezar con tu marketing y cuánto cuesta.">
+  <meta name="theme-color" content="#2233ff">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%232233ff'/%3E%3Cpath d='M8 32c6-14 10-14 16 0s10 14 16 0 10-14 16 0' stroke='%23cbb9ff' stroke-width='5' fill='none' stroke-linecap='round'/%3E%3C/svg%3E">
+
+  <!-- Tipografías: Fontshare (un link por familia) -->
+  <link rel="preconnect" href="https://api.fontshare.com" crossorigin>
+  <link rel="stylesheet" href="https://api.fontshare.com/v2/css?f[]=tanker@400&amp;display=swap">
+  <link rel="stylesheet" href="https://api.fontshare.com/v2/css?f[]=switzer@400,500,600&amp;display=swap">
+
+  <!-- Estilos compilados desde scss/main.scss -->
+  <link rel="stylesheet" href="../css/styles.css">
+  <script src="../js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+  <!-- ================= HEADER ================= -->
+  <header class="header" id="header">
+    <div class="header__inner">
+      <a class="logo" href="../index.html" aria-label="Señal, ir al inicio">Señal</a>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav">
+        <span class="nav-toggle__bar"></span>
+        <span class="visually-hidden">Abrir menú</span>
+      </button>
+
+      <nav class="nav" id="nav" aria-label="Principal">
+        <ul class="nav__list" role="list">
+          <li><a class="nav__link" href="servicios.html">Servicios</a></li>
+          <li><a class="nav__link" href="casos.html">Casos</a></li>
+          <li><a class="nav__link" href="diagnostico.html" aria-current="page">Diagnóstico</a></li>
+        </ul>
+        <a class="btn btn--light btn--sm" href="contacto.html">Agendar una llamada</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido">
+    <header class="page-head">
+      <div class="page-head__inner">
+        <h1 class="page-head__title">Diagnóstico en tres preguntas</h1>
+        <p class="page-head__lead">Respondé y te decimos por dónde empezar y cuánto cuesta, antes de hablar con nadie.</p>
+      </div>
+    </header>
+
+    <section class="diagnosis" aria-label="Cuestionario">
+      <div class="diagnosis__inner">
+        <div class="diagnosis__intro">
+          <h2>Qué recibís al terminar</h2>
+          <ul class="diagnosis__list" role="list">
+            <li><strong>Un plan recomendado</strong> según lo que hoy necesitás resolver.</li>
+            <li><strong>Un precio de referencia</strong> por mes, según tu inversión actual.</li>
+            <li><strong>Por dónde arrancaríamos</strong> según quién maneja hoy tu marketing.</li>
+          </ul>
+        </div>
+
+        <div class="quiz" id="quiz">
+          <div class="quiz__progress" aria-hidden="true"><span class="quiz__bar" id="quiz-bar"></span></div>
+          <p class="quiz__count" id="quiz-count">Pregunta 1 de 3</p>
+
+          <form class="quiz__form" id="quiz-form">
+            <fieldset class="quiz__step" data-step="0">
+              <legend class="quiz__question">¿Qué necesitás resolver primero?</legend>
+              <label class="option"><input type="radio" name="goal" value="find"><span>Que me conozca más gente</span></label>
+              <label class="option"><input type="radio" name="goal" value="convert"><span>Me visitan, pero compran poco</span></label>
+              <label class="option"><input type="radio" name="goal" value="retain"><span>Compran una vez y no vuelven</span></label>
+            </fieldset>
+
+            <fieldset class="quiz__step" data-step="1" hidden>
+              <legend class="quiz__question">¿Cuánto invertís hoy en publicidad por mes?</legend>
+              <label class="option"><input type="radio" name="budget" value="0"><span>Todavía nada</span></label>
+              <label class="option"><input type="radio" name="budget" value="1"><span>Menos de $500.000</span></label>
+              <label class="option"><input type="radio" name="budget" value="2"><span>Más de $500.000</span></label>
+            </fieldset>
+
+            <fieldset class="quiz__step" data-step="2" hidden>
+              <legend class="quiz__question">¿Quién maneja hoy tu marketing?</legend>
+              <label class="option"><input type="radio" name="team" value="me"><span>Yo, cuando puedo</span></label>
+              <label class="option"><input type="radio" name="team" value="inhouse"><span>Una persona del equipo</span></label>
+              <label class="option"><input type="radio" name="team" value="agency"><span>Otra agencia o freelancer</span></label>
+            </fieldset>
+
+            <div class="quiz__nav">
+              <button class="btn btn--ghost" type="button" id="quiz-back" hidden>Volver</button>
+              <p class="quiz__hint" id="quiz-hint" role="alert"></p>
+            </div>
+          </form>
+
+          <div class="result" id="quiz-result" tabindex="-1" hidden>
+            <p class="result__label">Te recomendamos</p>
+            <h3 class="result__plan" data-result="plan"></h3>
+            <p class="result__why" data-result="why"></p>
+            <ul class="result__includes" data-result="includes" role="list"></ul>
+            <p class="result__price">Desde <strong data-result="price"></strong> por mes</p>
+            <div class="result__actions">
+              <a class="btn btn--primary" href="contacto.html">Agendar una llamada</a>
+              <button class="btn btn--ghost" type="button" id="quiz-restart">Responder de nuevo</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <nav class="next" aria-label="Página siguiente">
+      <a class="next__link" href="contacto.html">
+        <span class="next__label">¿Preferís contarnos tu caso directamente?</span>
+        <span class="next__title">Agendá una llamada</span>
+      </a>
+    </nav>
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="footer">
+    <div class="footer__inner">
+      <p class="footer__brand">Señal</p>
+      <ul class="footer__links" role="list">
+        <li><a href="contacto.html">Contacto</a></li>
+        <li><a href="https://instagram.com/" target="_blank" rel="noopener">Instagram</a></li>
+        <li><a href="https://linkedin.com/" target="_blank" rel="noopener">LinkedIn</a></li>
+      </ul>
+      <p class="footer__credit">Proyecto de portfolio con marcas y resultados ficticios. Diseño y desarrollo: <a href="https://estudiozou.netlify.app/" target="_blank" rel="noopener">Estudio Zou</a></p>
+    </div>
+  </footer>
+</body>
+</html>

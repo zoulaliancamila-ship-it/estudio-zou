@@ -1027,6 +1027,15 @@ h3 {
   }
 }
 
+.projects-lead {
+  max-width: 60ch;
+  margin: 14px 0 0;
+  font-family: var(--font-text);
+  font-size: 1rem;
+  line-height: 1.7;
+  opacity: 0.85;
+}
+
 .project__media {
   position: relative;
   margin-bottom: 14px;
@@ -1042,6 +1051,22 @@ h3 {
 .project:hover .project__media {
   transform: translateY(-6px);
   box-shadow: 0 30px 50px -20px rgba(0, 0, 0, 0.6);
+}
+.project__shot {
+  aspect-ratio: 16/10;
+  overflow: hidden;
+  background: var(--cream);
+}
+.project__shot img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top;
+  transition: object-position 7s linear;
+}
+.project.is-playing .project__shot img {
+  object-position: bottom;
 }
 .project__hint {
   position: absolute;

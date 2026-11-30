@@ -1,0 +1,36 @@
+// Enlace a la página siguiente, al final de cada página interna
+@use "../abstracts" as *;
+
+.next {
+  @include container;
+  padding-bottom: clamp(4rem, 8vw, 6rem);
+
+  &__link {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 0.5rem 2rem;
+    padding-top: 1.5rem;
+    border-top: 2px solid color(roast);
+    text-decoration: none;
+    @include focus-ring;
+
+    &:hover .next__title {
+      color: color(cherry);
+    }
+  }
+
+  &__label {
+    color: color(roast-soft);
+  }
+
+  &__title {
+    font-family: font(display);
+    font-weight: 800;
+    font-size: clamp(2rem, 6vw, 4rem);
+    line-height: 1;
+    letter-spacing: -0.03em;
+    transition: color 0.2s $ease;
+  }
+}

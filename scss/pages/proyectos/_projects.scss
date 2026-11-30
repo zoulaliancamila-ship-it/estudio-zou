@@ -19,6 +19,16 @@
   }
 }
 
+// Bajada debajo del título de la sección "Proyectos de muestra"
+.projects-lead {
+  max-width: 60ch;
+  margin: 14px 0 0;
+  font-family: font(text);
+  font-size: 1rem;
+  line-height: 1.7;
+  opacity: 0.85;
+}
+
 .project {
   &__media {
     position: relative;
@@ -37,6 +47,27 @@
   &:hover &__media {
     transform: translateY(-6px);
     box-shadow: 0 30px 50px -20px rgba(0, 0, 0, 0.6);
+  }
+
+  // Captura de página completa (proyectos de muestra).
+  // Se ve el principio de la web y, con .is-playing, baja hasta el footer.
+  &__shot {
+    aspect-ratio: 16 / 10;
+    overflow: hidden;
+    background: color(cream);
+
+    img {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: top;
+      transition: object-position 7s linear;
+    }
+  }
+
+  &.is-playing &__shot img {
+    object-position: bottom;
   }
 
   // Cartelito "▶ recorrido" (se oculta mientras corre el video)

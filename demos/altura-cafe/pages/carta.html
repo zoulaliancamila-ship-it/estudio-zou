@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Carta | Altura</title>
+  <meta name="description" content="Espresso, filtrados y pastelería casera. Precios de la barra de Altura en Palermo.">
+  <meta name="theme-color" content="#dde3d3">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23b3262e'/%3E%3Cpath d='M12 46 28 18l8 14 5-8 11 22z' fill='%23f3f5ee'/%3E%3C/svg%3E">
+
+  <!-- Tipografías: Fontshare (un link por familia) -->
+  <link rel="preconnect" href="https://api.fontshare.com" crossorigin>
+  <link rel="stylesheet" href="https://api.fontshare.com/v2/css?f[]=cabinet-grotesk@500,700,800&amp;display=swap">
+  <link rel="stylesheet" href="https://api.fontshare.com/v2/css?f[]=erode@400,401,500&amp;display=swap">
+
+  <!-- Estilos compilados desde scss/main.scss -->
+  <link rel="stylesheet" href="../css/styles.css">
+  <script src="../js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+  <!-- ================= HEADER ================= -->
+  <header class="header" id="header">
+    <div class="header__inner">
+      <a class="logo" href="../index.html" aria-label="Altura, ir al inicio">
+        <svg class="logo__mark" viewBox="0 0 40 24" aria-hidden="true"><path d="M1 23 14 3l7 10 5-6 13 16z"/></svg>
+        <span class="logo__word">Altura</span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav">
+        <span class="nav-toggle__bar"></span>
+        <span class="visually-hidden">Abrir menú</span>
+      </button>
+
+      <nav class="nav" id="nav" aria-label="Principal">
+        <ul class="nav__list" role="list">
+          <li><a class="nav__link" href="lotes.html">Café en grano</a></li>
+          <li><a class="nav__link" href="receta.html">Receta en casa</a></li>
+          <li><a class="nav__link" href="carta.html" aria-current="page">Carta</a></li>
+          <li><a class="nav__link" href="visitanos.html">Visitanos</a></li>
+        </ul>
+        <a class="reserved" href="lotes.html">
+          Tus reservas <span class="reserved__count" data-reserved-count>0</span>
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido">
+    <header class="page-head">
+      <h1 class="page-head__title">La carta</h1>
+      <p class="page-head__lead">Leche entera de tambo o bebida de avena sin cargo extra. Todo lo dulce lo horneamos a la mañana.</p>
+    </header>
+
+    <section class="section menu" aria-label="Productos y precios">
+      <div class="tabs" role="tablist" aria-label="Secciones de la carta">
+        <button class="tabs__tab" type="button" role="tab" id="tab-espresso" aria-controls="panel-espresso" aria-selected="true">Barra de espresso</button>
+        <button class="tabs__tab" type="button" role="tab" id="tab-filtrados" aria-controls="panel-filtrados" aria-selected="false" tabindex="-1">Filtrados</button>
+        <button class="tabs__tab" type="button" role="tab" id="tab-comer" aria-controls="panel-comer" aria-selected="false" tabindex="-1">Para comer</button>
+      </div>
+
+      <div class="menu__panel" role="tabpanel" id="panel-espresso" aria-labelledby="tab-espresso">
+        <ul class="menu__list" role="list">
+          <li class="dish"><span class="dish__name">Espresso</span><span class="dish__desc">Doble, del lote de la semana</span><span class="dish__price">$3.600</span></li>
+          <li class="dish"><span class="dish__name">Cortado</span><span class="dish__desc">En vaso de vidrio</span><span class="dish__price">$3.900</span></li>
+          <li class="dish"><span class="dish__name">Flat white</span><span class="dish__desc">Doble espresso y leche texturizada</span><span class="dish__price">$4.800</span></li>
+          <li class="dish"><span class="dish__name">Capuccino</span><span class="dish__desc">Con cacao amargo opcional</span><span class="dish__price">$4.900</span></li>
+          <li class="dish"><span class="dish__name">Espresso tonic</span><span class="dish__desc">Tónica, hielo y piel de naranja</span><span class="dish__price">$5.600</span></li>
+        </ul>
+      </div>
+      <div class="menu__panel" role="tabpanel" id="panel-filtrados" aria-labelledby="tab-filtrados" hidden>
+        <ul class="menu__list" role="list">
+          <li class="dish"><span class="dish__name">V60</span><span class="dish__desc">Cualquiera de los cuatro lotes</span><span class="dish__price">$5.200</span></li>
+          <li class="dish"><span class="dish__name">Chemex para dos</span><span class="dish__desc">500 ml, servido en la mesa</span><span class="dish__price">$8.900</span></li>
+          <li class="dish"><span class="dish__name">Cold brew</span><span class="dish__desc">18 horas de extracción en frío</span><span class="dish__price">$5.400</span></li>
+          <li class="dish"><span class="dish__name">Vuelo de cata</span><span class="dish__desc">Tres orígenes lado a lado, 100 ml cada uno</span><span class="dish__price">$9.800</span></li>
+        </ul>
+      </div>
+      <div class="menu__panel" role="tabpanel" id="panel-comer" aria-labelledby="tab-comer" hidden>
+        <ul class="menu__list" role="list">
+          <li class="dish"><span class="dish__name">Medialuna de manteca</span><span class="dish__desc">Laminada en casa</span><span class="dish__price">$1.900</span></li>
+          <li class="dish"><span class="dish__name">Budín de limón y amapola</span><span class="dish__desc">Porción generosa</span><span class="dish__price">$3.800</span></li>
+          <li class="dish"><span class="dish__name">Alfajor de chocolate amargo</span><span class="dish__desc">Dulce de leche y cacao 70 %</span><span class="dish__price">$3.200</span></li>
+          <li class="dish"><span class="dish__name">Tostado de masa madre</span><span class="dish__desc">Palta, huevo poché y semillas</span><span class="dish__price">$8.700</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <nav class="next" aria-label="Página siguiente">
+      <a class="next__link" href="visitanos.html">
+        <span class="next__label">Te esperamos en Palermo</span>
+        <span class="next__title">Cómo llegar y horarios</span>
+      </a>
+    </nav>
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="footer">
+    <div class="footer__inner">
+      <p class="footer__brand">Altura</p>
+      <address class="footer__visit">
+        <strong>Gorriti 4870, Palermo</strong>
+        Lunes a viernes de 8 a 19 h. Sábados de 9 a 20 h. Domingos de 9 a 14 h.<br>
+        <a href="visitanos.html">Cómo llegar</a>
+      </address>
+      <ul class="footer__links" role="list">
+        <li><a href="https://instagram.com/" target="_blank" rel="noopener">Instagram</a></li>
+        <li><a href="mailto:hola@alturacafe.com.ar">hola@alturacafe.com.ar</a></li>
+      </ul>
+      <p class="footer__credit">Proyecto de portfolio. Diseño y desarrollo: <a href="https://estudiozou.netlify.app/" target="_blank" rel="noopener">Estudio Zou</a></p>
+    </div>
+  </footer>
+
+  <div class="toast" role="status" aria-live="polite" data-toast></div>
+</body>
+</html>

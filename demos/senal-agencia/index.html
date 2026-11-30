@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Señal | Agencia de marketing digital</title>
+  <meta name="description" content="Agencia de marketing digital en Buenos Aires. Pauta, SEO, contenido y automatizaciones para que te encuentren, te elijan y vuelvan.">
+  <meta name="theme-color" content="#2233ff">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%232233ff'/%3E%3Cpath d='M8 32c6-14 10-14 16 0s10 14 16 0 10-14 16 0' stroke='%23cbb9ff' stroke-width='5' fill='none' stroke-linecap='round'/%3E%3C/svg%3E">
+
+  <!-- Tipografías: Fontshare (un link por familia) -->
+  <link rel="preconnect" href="https://api.fontshare.com" crossorigin>
+  <link rel="stylesheet" href="https://api.fontshare.com/v2/css?f[]=tanker@400&amp;display=swap">
+  <link rel="stylesheet" href="https://api.fontshare.com/v2/css?f[]=switzer@400,500,600&amp;display=swap">
+
+  <!-- Estilos compilados desde scss/main.scss -->
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+  <!-- ================= HEADER ================= -->
+  <header class="header" id="header">
+    <div class="header__inner">
+      <a class="logo" href="index.html" aria-label="Señal, ir al inicio" aria-current="page">Señal</a>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav">
+        <span class="nav-toggle__bar"></span>
+        <span class="visually-hidden">Abrir menú</span>
+      </button>
+
+      <nav class="nav" id="nav" aria-label="Principal">
+        <ul class="nav__list" role="list">
+          <li><a class="nav__link" href="pages/servicios.html">Servicios</a></li>
+          <li><a class="nav__link" href="pages/casos.html">Casos</a></li>
+          <li><a class="nav__link" href="pages/diagnostico.html">Diagnóstico</a></li>
+        </ul>
+        <a class="btn btn--light btn--sm" href="pages/contacto.html">Agendar una llamada</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido">
+
+    <!-- ================= HERO ================= -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero__inner">
+        <h1 class="hero__title" id="hero-title">
+          <span>Que te encuentren.</span>
+          <span>Que te elijan.</span>
+          <span>Que vuelvan.</span>
+        </h1>
+
+        <div class="hero__aside">
+          <p class="hero__lead">Somos una agencia de marketing digital de Buenos Aires. Ordenamos tu pauta, tu contenido y tus mails para que cada peso invertido se convierta en clientes que podés medir.</p>
+          <div class="hero__actions">
+            <a class="btn btn--light" href="pages/diagnostico.html">Hacer el diagnóstico</a>
+            <a class="btn btn--outline" href="pages/casos.html">Ver casos</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- La onda pasa de ruido a señal. La dibuja el JS. -->
+      <svg class="wave" viewBox="0 0 1200 160" preserveAspectRatio="none" aria-hidden="true">
+        <path class="wave__path" id="wave-path" d="M0 80H1200"/>
+      </svg>
+    </section>
+
+    <!-- ================= GALERÍA ================= -->
+    <section class="gallery" aria-labelledby="gallery-title">
+      <div class="gallery__head">
+        <h2 id="gallery-title">Así se ve una semana en Señal</h2>
+        <p>Somos doce personas entre pauta, diseño, contenido y datos. Tocá una foto para verla en grande.</p>
+      </div>
+
+      <ul class="gallery__grid" role="list" data-gallery>
+        <li class="gallery__item">
+          <button class="gallery__open" type="button" data-full="https://images.unsplash.com/photo-1556761175-b413da4baf72?w=1800&q=80&auto=format">
+            <img src="https://images.unsplash.com/photo-1556761175-b413da4baf72?w=1000&q=70&auto=format&fit=crop" alt="Equipo trabajando en escritorios compartidos de una oficina abierta" width="1000" height="800" loading="lazy">
+            <span class="gallery__caption">Planificación de los lunes</span>
+          </button>
+        </li>
+        <li class="gallery__item">
+          <button class="gallery__open" type="button" data-full="https://images.unsplash.com/photo-1559136555-9303baea8ebd?w=1800&q=80&auto=format">
+            <img src="https://images.unsplash.com/photo-1559136555-9303baea8ebd?w=900&q=70&auto=format&fit=crop" alt="Oficina amplia con mesas largas y luz natural" width="900" height="500" loading="lazy">
+            <span class="gallery__caption">La oficina de Palermo</span>
+          </button>
+        </li>
+        <li class="gallery__item">
+          <button class="gallery__open" type="button" data-full="https://images.unsplash.com/photo-1561070791-2526d30994b5?w=1800&q=80&auto=format">
+            <img src="https://images.unsplash.com/photo-1561070791-2526d30994b5?w=600&q=70&auto=format&fit=crop" alt="Muestras de color impresas sobre una mesa" width="600" height="500" loading="lazy">
+            <span class="gallery__caption">Paletas de marca</span>
+          </button>
+        </li>
+        <li class="gallery__item">
+          <button class="gallery__open" type="button" data-full="https://images.unsplash.com/photo-1551434678-e076c223a692?w=1800&q=80&auto=format">
+            <img src="https://images.unsplash.com/photo-1551434678-e076c223a692?w=600&q=70&auto=format&fit=crop" alt="Dos personas revisando datos en sus computadoras" width="600" height="500" loading="lazy">
+            <span class="gallery__caption">Revisión de campañas</span>
+          </button>
+        </li>
+        <li class="gallery__item">
+          <button class="gallery__open" type="button" data-full="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?w=1800&q=80&auto=format">
+            <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?w=900&q=70&auto=format&fit=crop" alt="Manos sobre una mesa de reunión con laptops y anotadores" width="900" height="500" loading="lazy">
+            <span class="gallery__caption">Taller de estrategia con un cliente</span>
+          </button>
+        </li>
+        <li class="gallery__item">
+          <button class="gallery__open" type="button" data-full="https://images.unsplash.com/photo-1515169067868-5387ec356754?w=1800&q=80&auto=format">
+            <img src="https://images.unsplash.com/photo-1515169067868-5387ec356754?w=900&q=70&auto=format&fit=crop" alt="Grupo de personas conversando en un evento de noche" width="900" height="500" loading="lazy">
+            <span class="gallery__caption">Cierre de trimestre</span>
+          </button>
+        </li>
+      </ul>
+    </section>
+  </main>
+
+  <!-- Visor de la galería -->
+  <dialog class="lightbox" id="lightbox" aria-label="Foto ampliada">
+    <img class="lightbox__img" src="" alt="">
+    <div class="lightbox__bar">
+      <p class="lightbox__caption" data-lightbox-caption></p>
+      <div class="lightbox__controls">
+        <button class="lightbox__btn" type="button" data-lightbox="prev">Anterior</button>
+        <button class="lightbox__btn" type="button" data-lightbox="next">Siguiente</button>
+        <button class="lightbox__btn" type="button" data-lightbox="close">Cerrar</button>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="footer">
+    <div class="footer__inner">
+      <p class="footer__brand">Señal</p>
+      <ul class="footer__links" role="list">
+        <li><a href="pages/contacto.html">Contacto</a></li>
+        <li><a href="https://instagram.com/" target="_blank" rel="noopener">Instagram</a></li>
+        <li><a href="https://linkedin.com/" target="_blank" rel="noopener">LinkedIn</a></li>
+      </ul>
+      <p class="footer__credit">Proyecto de portfolio con marcas y resultados ficticios. Diseño y desarrollo: <a href="https://estudiozou.netlify.app/" target="_blank" rel="noopener">Estudio Zou</a></p>
+    </div>
+  </footer>
+</body>
+</html>

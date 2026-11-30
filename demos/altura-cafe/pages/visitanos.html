@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Visitanos | Altura</title>
+  <meta name="description" content="Altura está en Gorriti 4870, Palermo. Horarios, cómo llegar y contacto por WhatsApp.">
+  <meta name="theme-color" content="#dde3d3">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23b3262e'/%3E%3Cpath d='M12 46 28 18l8 14 5-8 11 22z' fill='%23f3f5ee'/%3E%3C/svg%3E">
+
+  <!-- Tipografías: Fontshare (un link por familia) -->
+  <link rel="preconnect" href="https://api.fontshare.com" crossorigin>
+  <link rel="stylesheet" href="https://api.fontshare.com/v2/css?f[]=cabinet-grotesk@500,700,800&amp;display=swap">
+  <link rel="stylesheet" href="https://api.fontshare.com/v2/css?f[]=erode@400,401,500&amp;display=swap">
+
+  <!-- Estilos compilados desde scss/main.scss -->
+  <link rel="stylesheet" href="../css/styles.css">
+  <script src="../js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+  <!-- ================= HEADER ================= -->
+  <header class="header" id="header">
+    <div class="header__inner">
+      <a class="logo" href="../index.html" aria-label="Altura, ir al inicio">
+        <svg class="logo__mark" viewBox="0 0 40 24" aria-hidden="true"><path d="M1 23 14 3l7 10 5-6 13 16z"/></svg>
+        <span class="logo__word">Altura</span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav">
+        <span class="nav-toggle__bar"></span>
+        <span class="visually-hidden">Abrir menú</span>
+      </button>
+
+      <nav class="nav" id="nav" aria-label="Principal">
+        <ul class="nav__list" role="list">
+          <li><a class="nav__link" href="lotes.html">Café en grano</a></li>
+          <li><a class="nav__link" href="receta.html">Receta en casa</a></li>
+          <li><a class="nav__link" href="carta.html">Carta</a></li>
+          <li><a class="nav__link" href="visitanos.html" aria-current="page">Visitanos</a></li>
+        </ul>
+        <a class="reserved" href="lotes.html">
+          Tus reservas <span class="reserved__count" data-reserved-count>0</span>
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido">
+    <header class="page-head">
+      <h1 class="page-head__title">Visitanos</h1>
+      <p class="page-head__lead">Estamos en Palermo, a dos cuadras de Plaza Armenia. Hay mesas adentro, una barra para seis personas y un patio con sombra.</p>
+    </header>
+
+    <section class="section visit" aria-label="Dirección y horarios">
+      <div class="visit__grid">
+        <img class="visit__photo" src="https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?w=1100&q=70&auto=format&fit=crop" alt="Salón de la cafetería con cartel luminoso y lámparas colgantes" width="1100" height="800" loading="lazy">
+
+        <div class="visit__info">
+          <p class="visit__status" data-open-status>Consultá nuestros horarios.</p>
+          <address class="visit__address">
+            Gorriti 4870, Palermo<br>
+            Ciudad de Buenos Aires
+          </address>
+
+          <table class="hours">
+            <caption class="visually-hidden">Horarios de atención</caption>
+            <tbody>
+              <tr data-days="1,2,3,4,5"><th scope="row">Lunes a viernes</th><td>8 a 19 h</td></tr>
+              <tr data-days="6"><th scope="row">Sábados</th><td>9 a 20 h</td></tr>
+              <tr data-days="0"><th scope="row">Domingos</th><td>9 a 14 h</td></tr>
+            </tbody>
+          </table>
+
+          <div class="visit__actions">
+            <a class="btn btn--solid" href="https://maps.google.com/?q=Gorriti+4870+Palermo+Buenos+Aires" target="_blank" rel="noopener">Cómo llegar</a>
+            <a class="btn btn--ghost" href="https://wa.me/5491100000000" target="_blank" rel="noopener">Escribinos por WhatsApp</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <nav class="next" aria-label="Página siguiente">
+      <a class="next__link" href="lotes.html">
+        <span class="next__label">Para llevarte a casa</span>
+        <span class="next__title">Reservá café en grano</span>
+      </a>
+    </nav>
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="footer">
+    <div class="footer__inner">
+      <p class="footer__brand">Altura</p>
+      <address class="footer__visit">
+        <strong>Gorriti 4870, Palermo</strong>
+        Lunes a viernes de 8 a 19 h. Sábados de 9 a 20 h. Domingos de 9 a 14 h.
+      </address>
+      <ul class="footer__links" role="list">
+        <li><a href="https://instagram.com/" target="_blank" rel="noopener">Instagram</a></li>
+        <li><a href="mailto:hola@alturacafe.com.ar">hola@alturacafe.com.ar</a></li>
+      </ul>
+      <p class="footer__credit">Proyecto de portfolio. Diseño y desarrollo: <a href="https://estudiozou.netlify.app/" target="_blank" rel="noopener">Estudio Zou</a></p>
+    </div>
+  </footer>
+
+  <div class="toast" role="status" aria-live="polite" data-toast></div>
+</body>
+</html>

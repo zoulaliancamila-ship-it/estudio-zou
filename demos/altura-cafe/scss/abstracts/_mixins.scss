@@ -1,0 +1,54 @@
+// =========================================================
+// MIXINS Y FUNCIONES
+// =========================================================
+@use "sass:map";
+@use "variables" as *;
+
+// color(cherry) -> var(--cherry)
+@function color($name) {
+  // "#{...}" convierte nombres que Sass lee como colores (snow, tan) en texto
+  $key: "#{$name}";
+  @if not map.has-key($colors, $key) {
+    @error "El color `#{$key}` no existe en $colors.";
+  }
+  @return var(--#{$key});
+}
+
+// font(display) -> var(--font-display)
+@function font($name) {
+  @return var(--font-#{$name});
+}
+
+// fs(lg) -> 1.65rem
+@function fs($step) {
+  @return map.get($type-scale, $step);
+}
+
+// @include respond(md) { ... }  (mobile = max-width)
+@mixin respond($name) {
+  @media (max-width: map.get($breakpoints, $name)) {
+    @content;
+  }
+}
+
+// Contenedor centrado con márgenes laterales
+@mixin container {
+  width: min(100% - 2 * #{$gutter}, $container);
+  margin-inline: auto;
+}
+
+// Flex rápido: @include flex(center, space-between, 1rem)
+@mixin flex($align: center, $justify: flex-start, $gap: 0) {
+  display: flex;
+  align-items: $align;
+  justify-content: $justify;
+  gap: $gap;
+}
+
+// Foco visible y consistente para teclado
+@mixin focus-ring($c: color(cherry)) {
+  &:focus-visible {
+    outline: 2px solid $c;
+    outline-offset: 3px;
+  }
+}

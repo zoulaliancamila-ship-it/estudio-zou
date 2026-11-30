@@ -1,0 +1,38 @@
+// Botones: rectos, finos, sin estridencias
+@use "../abstracts" as *;
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 3rem;
+  padding: 0.8rem 1.6rem;
+  border: 1px solid transparent;
+  border-radius: $radius;
+  font-family: font(text);
+  font-weight: 500;
+  font-size: fs(sm);
+  letter-spacing: 0.02em;
+  text-decoration: none;
+  transition: background-color 0.3s $ease, color 0.3s $ease, border-color 0.3s $ease;
+  @include focus-ring;
+
+  &--dark {
+    background: color(slate);
+    color: color(bone);
+
+    &:hover {
+      background: color(bronze);
+    }
+  }
+
+  &--outline-light {
+    border-color: rgba(246, 245, 241, 0.6);
+    color: color(bone);
+
+    &:hover {
+      background: color(bone);
+      color: color(ink);
+    }
+  }
+}

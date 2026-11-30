@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lindero | Propiedades de autor</title>
+  <meta name="description" content="Inmobiliaria boutique de propiedades premium en San Isidro, Nordelta, Palermo Chico y José Ignacio. Venta privada, tasaciones confidenciales y visitas acompañadas.">
+  <meta name="theme-color" content="#2e3430">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%232e3430'/%3E%3Cpath d='M18 14v36h28' stroke='%23c9a77c' stroke-width='4' fill='none'/%3E%3C/svg%3E">
+
+  <!-- Tipografías: Fontshare (un link por familia) -->
+  <link rel="preconnect" href="https://api.fontshare.com" crossorigin>
+  <link rel="stylesheet" href="https://api.fontshare.com/v2/css?f[]=boska@300,301,400&amp;display=swap">
+  <link rel="stylesheet" href="https://api.fontshare.com/v2/css?f[]=general-sans@400,500,600&amp;display=swap">
+
+  <!-- Estilos compilados desde scss/main.scss -->
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+  <!-- ================= HEADER ================= -->
+  <header class="header" id="header">
+    <div class="header__inner">
+      <a class="logo" href="index.html" aria-label="Lindero, ir al inicio" aria-current="page">
+        <svg class="logo__mark" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 2v17h17"/></svg>
+        Lindero
+      </a>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav">
+        <span class="nav-toggle__label">Menú</span>
+      </button>
+
+      <nav class="nav" id="nav" aria-label="Principal">
+        <ul class="nav__list" role="list">
+          <li><a class="nav__link" href="pages/propiedades.html">Propiedades</a></li>
+          <li><a class="nav__link" href="pages/como-trabajamos.html">Cómo trabajamos</a></li>
+        </ul>
+        <a class="btn btn--outline-light nav__cta" href="pages/vender.html">Vender con Lindero</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido">
+
+    <!-- ================= HERO ================= -->
+    <section class="hero" aria-labelledby="hero-title">
+      <img class="hero__bg" src="https://images.unsplash.com/photo-1613490493576-7fde63acd811?w=2000&q=75&auto=format&fit=crop" alt="Casa contemporánea blanca con piscina al atardecer" width="2000" height="1333" fetchpriority="high">
+
+      <div class="hero__inner">
+        <h1 class="hero__title" id="hero-title">Casas que se venden en privado, a quien las va a habitar.</h1>
+
+        <div class="hero__bottom">
+          <p class="hero__lead">Representamos un número limitado de propiedades en San Isidro, Nordelta, Palermo Chico y José Ignacio. Muchas nunca llegan a los portales.</p>
+
+          <article class="feature" aria-labelledby="feature-title">
+            <h2 class="feature__title" id="feature-title">Casa Los Ceibos, San Isidro</h2>
+            <dl class="feature__specs">
+              <div><dt>Superficie</dt><dd>620 m²</dd></div>
+              <div><dt>Terreno</dt><dd>1.400 m²</dd></div>
+              <div><dt>Dormitorios</dt><dd>4</dd></div>
+              <div><dt>Valor</dt><dd>USD 1.450.000</dd></div>
+            </dl>
+            <a class="feature__link" href="pages/propiedades.html">Ver todas las propiedades</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= GALERÍA ================= -->
+    <section class="gallery" aria-labelledby="gallery-title">
+      <div class="gallery__head">
+        <h2 id="gallery-title">Lo que se recorre en persona</h2>
+        <p>Algunos ambientes de las propiedades que representamos hoy. Tocá una foto para verla en grande.</p>
+      </div>
+
+      <ul class="gallery__grid" role="list" data-gallery>
+        <li class="gallery__item">
+          <button class="gallery__open" type="button" data-full="https://images.unsplash.com/photo-1600573472550-8090b5e0745e?w=1800&q=80&auto=format">
+            <img src="https://images.unsplash.com/photo-1600573472550-8090b5e0745e?w=1100&q=70&auto=format&fit=crop" alt="Living con paredes de vidrio abierto a la piscina" width="1100" height="700" loading="lazy">
+            <span class="gallery__caption">Casa Médanos, living sobre la piscina</span>
+          </button>
+        </li>
+        <li class="gallery__item">
+          <button class="gallery__open" type="button" data-full="https://images.unsplash.com/photo-1616594039964-ae9021a400a0?w=1800&q=80&auto=format">
+            <img src="https://images.unsplash.com/photo-1616594039964-ae9021a400a0?w=800&q=70&auto=format&fit=crop" alt="Dormitorio principal con cama tapizada y lámpara de diseño" width="800" height="700" loading="lazy">
+            <span class="gallery__caption">Casa Los Ceibos, suite principal</span>
+          </button>
+        </li>
+        <li class="gallery__item">
+          <button class="gallery__open" type="button" data-full="https://images.unsplash.com/photo-1600566752355-35792bedcfea?w=1800&q=80&auto=format">
+            <img src="https://images.unsplash.com/photo-1600566752355-35792bedcfea?w=700&q=70&auto=format&fit=crop" alt="Baño en tonos grises con bañera exenta" width="700" height="500" loading="lazy">
+            <span class="gallery__caption">Piso Alvear, baño principal</span>
+          </button>
+        </li>
+        <li class="gallery__item">
+          <button class="gallery__open" type="button" data-full="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?w=1800&q=80&auto=format">
+            <img src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?w=700&q=70&auto=format&fit=crop" alt="Comedor de doble altura junto a una escalera de hormigón" width="700" height="500" loading="lazy">
+            <span class="gallery__caption">Casa El Golf, comedor de doble altura</span>
+          </button>
+        </li>
+        <li class="gallery__item">
+          <button class="gallery__open" type="button" data-full="https://images.unsplash.com/photo-1600573472591-ee6b68d14c68?w=1800&q=80&auto=format">
+            <img src="https://images.unsplash.com/photo-1600573472591-ee6b68d14c68?w=700&q=70&auto=format&fit=crop" alt="Ventanal de piso a techo que da a una terraza" width="700" height="500" loading="lazy">
+            <span class="gallery__caption">Dúplex Libertador, salida a la terraza</span>
+          </button>
+        </li>
+        <li class="gallery__item">
+          <button class="gallery__open" type="button" data-full="https://images.unsplash.com/photo-1600607688969-a5bfcd646154?w=1800&q=80&auto=format">
+            <img src="https://images.unsplash.com/photo-1600607688969-a5bfcd646154?w=1800&q=70&auto=format&fit=crop" alt="Casa de dos plantas con jardín y un árbol grande al frente" width="1800" height="700" loading="lazy">
+            <span class="gallery__caption">Casa Barranca, jardín y galería</span>
+          </button>
+        </li>
+      </ul>
+    </section>
+  </main>
+
+  <!-- Visor de la galería -->
+  <dialog class="lightbox" id="lightbox" aria-label="Foto ampliada">
+    <img class="lightbox__img" src="" alt="">
+    <div class="lightbox__bar">
+      <p class="lightbox__caption" data-lightbox-caption></p>
+      <div class="lightbox__controls">
+        <button class="lightbox__btn" type="button" data-lightbox="prev">Anterior</button>
+        <button class="lightbox__btn" type="button" data-lightbox="next">Siguiente</button>
+        <button class="lightbox__btn" type="button" data-lightbox="close">Cerrar</button>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="footer">
+    <div class="footer__inner">
+      <p class="footer__brand">Lindero</p>
+      <address class="footer__offices">
+        <p><strong>San Isidro</strong><br>Av. del Libertador 16200</p>
+        <p><strong>José Ignacio</strong><br>Calle Los Teros s/n</p>
+      </address>
+      <ul class="footer__links" role="list">
+        <li><a href="mailto:privado@lindero.com.ar">privado@lindero.com.ar</a></li>
+        <li><a href="https://instagram.com/" target="_blank" rel="noopener">Instagram</a></li>
+      </ul>
+      <p class="footer__credit">Proyecto de portfolio. Diseño y desarrollo: <a href="https://estudiozou.netlify.app/" target="_blank" rel="noopener">Estudio Zou</a></p>
+    </div>
+  </footer>
+</body>
+</html>

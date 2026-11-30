@@ -1,0 +1,23 @@
+// Estructura común de secciones
+@use "../abstracts" as *;
+
+.section {
+  @include container;
+  padding-block: clamp(4.5rem, 10vw, 8rem);
+
+  &__head {
+    display: grid;
+    grid-template-columns: minmax(0, 1.2fr) minmax(0, 0.8fr);
+    gap: 1rem 4rem;
+    align-items: end;
+    margin-bottom: clamp(2.5rem, 5vw, 4rem);
+
+    p {
+      color: color(ink-soft);
+    }
+
+    @include respond(md) {
+      grid-template-columns: 1fr;
+    }
+  }
+}

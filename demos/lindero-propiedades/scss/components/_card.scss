@@ -1,0 +1,82 @@
+// Ficha de propiedad (la genera el JS desde un array de objetos)
+@use "../abstracts" as *;
+
+.card {
+  position: relative;
+  display: grid;
+  gap: 1rem;
+
+  &__media {
+    position: relative;
+    overflow: hidden;
+    aspect-ratio: 4 / 5;
+    background: color(stone);
+
+    img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 1.2s $ease;
+    }
+  }
+
+  &:hover &__media img {
+    transform: scale(1.04);
+  }
+
+  &__save {
+    position: absolute;
+    top: 0.75rem;
+    right: 0.75rem;
+    display: grid;
+    place-items: center;
+    width: 2.75rem;
+    height: 2.75rem;
+    border-radius: 50%;
+    background: rgba(246, 245, 241, 0.92);
+    color: color(ink);
+    transition: background-color 0.3s $ease;
+    @include focus-ring(color(bone));
+
+    svg {
+      width: 1.1rem;
+      fill: none;
+      stroke: currentColor;
+      stroke-width: 1.5;
+    }
+
+    &[aria-pressed="true"] {
+      background: color(slate);
+      color: color(bronze-light);
+
+      svg {
+        fill: currentColor;
+      }
+    }
+  }
+
+  &__zone {
+    @include spec-text;
+    color: color(bronze);
+  }
+
+  &__title {
+    margin-top: 0.15rem;
+    font-size: fs(lg);
+  }
+
+  &__specs {
+    @include flex(center, flex-start, 0 1.25rem);
+    flex-wrap: wrap;
+    padding-top: 0.8rem;
+    border-top: 1px solid color(travertine);
+    @include spec-text;
+    color: color(ink-soft);
+  }
+
+  &__price {
+    margin-top: 0.4rem;
+    font-family: font(display);
+    font-size: fs(md);
+  }
+}

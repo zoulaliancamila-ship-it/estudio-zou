@@ -1,0 +1,147 @@
+// Header cobalto, siempre visible
+@use "../abstracts" as *;
+
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  background: color(cobalt);
+  color: color(snow);
+  transition: box-shadow 0.25s $ease;
+
+  &.is-scrolled {
+    box-shadow: 0 1px 0 color(cobalt-deep);
+  }
+
+  &__inner {
+    @include container;
+    @include flex(center, space-between, 1.5rem);
+    height: var(--header-h);
+  }
+}
+
+.logo {
+  font-family: font(display);
+  font-size: fs(xl);
+  line-height: 1;
+  text-decoration: none;
+  @include focus-ring(color(lilac));
+}
+
+.nav {
+  @include flex(center, flex-end, 2rem);
+
+  &__list {
+    @include flex(center, flex-start, 1.75rem);
+  }
+
+  &__link {
+    font-weight: 500;
+    text-decoration: none;
+    @include focus-ring(color(lilac));
+
+    &:hover,
+    &[aria-current="page"] {
+      color: color(lilac);
+    }
+
+    // Página actual: subrayado lila
+    &[aria-current="page"] {
+      text-decoration: underline;
+      text-decoration-thickness: 2px;
+      text-underline-offset: 6px;
+    }
+  }
+}
+
+// El botón del header marca cuando estás en Contacto
+.header .btn[aria-current="page"] {
+  background: color(lilac);
+}
+
+.nav-toggle {
+  display: none;
+  width: 2.75rem;
+  height: 2.75rem;
+  place-items: center;
+  @include focus-ring(color(lilac));
+
+  &__bar,
+  &__bar::before,
+  &__bar::after {
+    display: block;
+    width: 1.5rem;
+    height: 2px;
+    background: color(snow);
+    transition: transform 0.25s $ease, background-color 0.25s $ease;
+  }
+
+  &__bar {
+    position: relative;
+
+    &::before,
+    &::after {
+      content: "";
+      position: absolute;
+      left: 0;
+    }
+
+    &::before {
+      top: -7px;
+    }
+
+    &::after {
+      top: 7px;
+    }
+  }
+
+  &[aria-expanded="true"] .nav-toggle__bar {
+    background: transparent;
+
+    &::before {
+      transform: translateY(7px) rotate(45deg);
+    }
+
+    &::after {
+      transform: translateY(-7px) rotate(-45deg);
+    }
+  }
+}
+
+@include respond(md) {
+  .nav-toggle {
+    display: grid;
+  }
+
+  .nav {
+    position: fixed;
+    inset: var(--header-h) 0 auto;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 2rem;
+    padding: 1.5rem var(--gutter) 2.5rem;
+    background: color(cobalt);
+    border-bottom: 2px solid color(cobalt-deep);
+    transform: translateY(-120%);
+    visibility: hidden;
+    transition: transform 0.3s $ease, visibility 0.3s;
+
+    &.is-open {
+      transform: none;
+      visibility: visible;
+    }
+
+    &__list {
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 0.75rem;
+    }
+
+    &__link {
+      font-family: font(display);
+      font-size: fs("2xl");
+      font-weight: 400;
+      line-height: 1.1;
+    }
+  }
+}

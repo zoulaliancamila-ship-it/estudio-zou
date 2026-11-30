@@ -1,0 +1,62 @@
+// Footer: igual en todas las páginas, con lo esencial para visitarnos
+@use "../abstracts" as *;
+
+.footer {
+  background: color(roast);
+  color: color(sage);
+
+  &__inner {
+    @include container;
+    display: grid;
+    grid-template-columns: 1fr 1.2fr 1fr;
+    gap: 2rem 3rem;
+    padding-block: 3rem 2rem;
+
+    @include respond(md) {
+      grid-template-columns: 1fr;
+    }
+  }
+
+  &__brand {
+    font-family: font(display);
+    font-weight: 800;
+    font-size: fs("2xl");
+    line-height: 1;
+    letter-spacing: -0.03em;
+  }
+
+  &__visit {
+    font-style: normal;
+    line-height: 1.5;
+
+    strong {
+      display: block;
+      margin-bottom: 0.3rem;
+      font-family: font(display);
+      font-weight: 700;
+      color: color(paper);
+    }
+  }
+
+  &__links {
+    display: grid;
+    align-content: start;
+    gap: 0.4rem;
+  }
+
+  a {
+    @include focus-ring(color(sage));
+
+    &:hover {
+      color: color(paper);
+    }
+  }
+
+  &__credit {
+    grid-column: 1 / -1;
+    padding-top: 1.5rem;
+    border-top: 1px solid rgba(221, 227, 211, 0.2);
+    font-size: fs(sm);
+    opacity: 0.85;
+  }
+}

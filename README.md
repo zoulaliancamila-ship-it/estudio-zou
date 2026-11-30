@@ -16,6 +16,20 @@ Todas comparten la misma navbar y el footer. El contacto tiene su propia página
 
 La guía de entrega para clientes es un proyecto aparte (`estudio-zou-entrega`).
 
+## Proyectos de muestra (`demos/`)
+
+Tres webs completas, con marcas ficticias, que muestran cómo me adapto a distintos rubros. Se publican junto con el portfolio, por ejemplo en `estudiozou.netlify.app/demos/altura-cafe/`.
+
+| Carpeta | Rubro | Páginas |
+| --- | --- | --- |
+| `demos/altura-cafe/` | Cafetería de especialidad | inicio, café en grano, receta, carta, visitanos |
+| `demos/lindero-propiedades/` | Inmobiliaria high ticket | inicio, propiedades, cómo trabajamos, vender |
+| `demos/senal-agencia/` | Agencia de marketing | inicio, servicios, casos, diagnóstico, contacto |
+
+Cada una es un sitio independiente, con su propio `index.html`, `pages/`, `scss/`, `css/styles.css` y `js/main.js`. Si cambiás su SCSS, compilalo desde la carpeta de esa demo con `npm run build:css`.
+
+En `proyectos.html` cada demo se muestra con una captura de página completa (`images/demos/`) que se desplaza al pasar el mouse, o sola en el celular cuando la tarjeta aparece en pantalla. Altura también aparece en la galería del hero del inicio (`images/demos/altura-cafe-portada.jpg`).
+
 El inicio tiene que llamarse `index.html`: es el archivo que abre el hosting cuando alguien entra a la dirección de la web.
 
 ## Estilos

@@ -1,0 +1,57 @@
+// Footer
+@use "../abstracts" as *;
+
+.footer {
+  background: color(slate);
+  color: color(stone);
+
+  &__inner {
+    @include container;
+    display: grid;
+    grid-template-columns: 1.2fr 1.4fr 1fr;
+    gap: 2.5rem 3rem;
+    padding-block: 4rem 2.5rem;
+
+    @include respond(md) {
+      grid-template-columns: 1fr;
+    }
+  }
+
+  &__brand {
+    font-family: font(display);
+    font-size: fs("2xl");
+    font-weight: 300;
+    line-height: 1;
+  }
+
+  &__offices {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1.5rem;
+    font-style: normal;
+    font-size: fs(sm);
+
+    strong {
+      font-weight: 500;
+      color: color(bronze-light);
+    }
+  }
+
+  &__links {
+    display: grid;
+    gap: 0.5rem;
+    font-size: fs(sm);
+  }
+
+  a {
+    @include focus-ring(color(bronze-light));
+  }
+
+  &__credit {
+    grid-column: 1 / -1;
+    padding-top: 2rem;
+    border-top: 1px solid rgba(246, 245, 241, 0.15);
+    font-size: fs(xs);
+    opacity: 0.8;
+  }
+}

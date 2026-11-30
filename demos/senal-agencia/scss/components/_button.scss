@@ -1,0 +1,70 @@
+// Botones
+@use "../abstracts" as *;
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 3.25rem;
+  padding: 0.8rem 1.5rem;
+  border: 2px solid transparent;
+  border-radius: 999px;
+  font-family: font(text);
+  font-weight: 600;
+  font-size: fs(base);
+  line-height: 1;
+  text-decoration: none;
+  transition: background-color 0.2s $ease, color 0.2s $ease, border-color 0.2s $ease, transform 0.2s $ease;
+  @include focus-ring(color(lilac));
+
+  &:active {
+    transform: scale(0.97);
+  }
+
+  // Sobre fondos de color
+  &--light {
+    background: color(snow);
+    color: color(ink);
+
+    &:hover {
+      background: color(lilac);
+    }
+  }
+
+  &--outline {
+    border-color: rgba(243, 244, 247, 0.55);
+    color: color(snow);
+
+    &:hover {
+      border-color: color(snow);
+      background: rgba(243, 244, 247, 0.1);
+    }
+  }
+
+  // Sobre fondos claros
+  &--primary {
+    background: color(cobalt);
+    color: color(snow);
+    @include focus-ring(color(ink));
+
+    &:hover {
+      background: color(cobalt-deep);
+    }
+  }
+
+  &--ghost {
+    border-color: color(line);
+    color: color(ink);
+    @include focus-ring(color(cobalt));
+
+    &:hover {
+      border-color: color(ink);
+    }
+  }
+
+  &--sm {
+    min-height: 2.75rem;
+    padding: 0.6rem 1.1rem;
+    font-size: fs(sm);
+  }
+}

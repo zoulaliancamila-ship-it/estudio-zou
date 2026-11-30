@@ -112,9 +112,29 @@
     }, { rootMargin: "400px 0px" })
     : null;
 
+  // Proyectos de muestra: en vez de video tienen una captura larga (.project__shot)
+  // que se desplaza con CSS cuando la tarjeta tiene la clase .is-playing
+  function bindShot(card) {
+    if (canHover) {
+      card.addEventListener("mouseenter", function () { card.classList.add("is-playing"); });
+      card.addEventListener("mouseleave", function () { card.classList.remove("is-playing"); });
+      card.addEventListener("focusin", function () { card.classList.add("is-playing"); });
+      card.addEventListener("focusout", function () { card.classList.remove("is-playing"); });
+    } else if (!reduceMotion && hasObserver) {
+      new IntersectionObserver(function (entries) {
+        entries.forEach(function (entry) {
+          card.classList.toggle("is-playing", entry.intersectionRatio >= 0.6);
+        });
+      }, { threshold: [0, 0.6] }).observe(card);
+    }
+  }
+
   projects.forEach(function (card) {
     var video = card.querySelector("video");
-    if (!video) return;
+    if (!video) {
+      if (card.querySelector(".project__shot")) bindShot(card);
+      return;
+    }
 
     if (nearViewport) nearViewport.observe(card);
     else preload(video);

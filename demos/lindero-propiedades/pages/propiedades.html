@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Propiedades | Lindero</title>
+  <meta name="description" content="Casas y departamentos premium en San Isidro, Nordelta, Palermo Chico y José Ignacio. Filtrá por zona, tipo y valor.">
+  <meta name="theme-color" content="#2e3430">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%232e3430'/%3E%3Cpath d='M18 14v36h28' stroke='%23c9a77c' stroke-width='4' fill='none'/%3E%3C/svg%3E">
+
+  <!-- Tipografías: Fontshare (un link por familia) -->
+  <link rel="preconnect" href="https://api.fontshare.com" crossorigin>
+  <link rel="stylesheet" href="https://api.fontshare.com/v2/css?f[]=boska@300,301,400&amp;display=swap">
+  <link rel="stylesheet" href="https://api.fontshare.com/v2/css?f[]=general-sans@400,500,600&amp;display=swap">
+
+  <!-- Estilos compilados desde scss/main.scss -->
+  <link rel="stylesheet" href="../css/styles.css">
+  <script src="../js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+  <!-- ================= HEADER ================= -->
+  <header class="header header--solid" id="header">
+    <div class="header__inner">
+      <a class="logo" href="../index.html" aria-label="Lindero, ir al inicio">
+        <svg class="logo__mark" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 2v17h17"/></svg>
+        Lindero
+      </a>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav">
+        <span class="nav-toggle__label">Menú</span>
+      </button>
+
+      <nav class="nav" id="nav" aria-label="Principal">
+        <ul class="nav__list" role="list">
+          <li><a class="nav__link" href="propiedades.html" aria-current="page">Propiedades</a></li>
+          <li><a class="nav__link" href="como-trabajamos.html">Cómo trabajamos</a></li>
+        </ul>
+        <a class="btn btn--outline-light nav__cta" href="vender.html">Vender con Lindero</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido">
+    <header class="page-head">
+      <h1 class="page-head__title">Propiedades disponibles</h1>
+      <p class="page-head__lead">Filtrá por zona, tipo y valor. Guardá las que te interesen y las vemos juntos en la primera reunión.</p>
+    </header>
+
+    <section class="section listings" aria-label="Listado de propiedades">
+      <form class="filters" id="filters" aria-label="Filtrar propiedades">
+        <div class="field">
+          <label class="field__label" for="f-zone">Zona</label>
+          <select class="field__control" id="f-zone" name="zone">
+            <option value="todas">Todas las zonas</option>
+            <option value="San Isidro">San Isidro</option>
+            <option value="Nordelta">Nordelta</option>
+            <option value="Palermo Chico">Palermo Chico</option>
+            <option value="José Ignacio">José Ignacio</option>
+          </select>
+        </div>
+        <div class="field">
+          <label class="field__label" for="f-type">Tipo</label>
+          <select class="field__control" id="f-type" name="type">
+            <option value="todos">Casas y departamentos</option>
+            <option value="casa">Casas</option>
+            <option value="departamento">Departamentos</option>
+          </select>
+        </div>
+        <div class="field field--range">
+          <label class="field__label" for="f-price">Hasta <output id="f-price-out" for="f-price">USD 2.500.000</output></label>
+          <input class="range" type="range" id="f-price" name="price" min="600000" max="2500000" step="50000" value="2500000">
+        </div>
+        <label class="toggle">
+          <input type="checkbox" name="saved">
+          <span>Solo guardadas (<span data-saved-count>0</span>)</span>
+        </label>
+      </form>
+
+      <p class="listings__count" id="results-count" aria-live="polite"></p>
+      <ul class="listings__grid" id="listings" role="list"></ul>
+
+      <div class="empty" id="empty" hidden>
+        <p class="empty__title">No hay propiedades con esos filtros.</p>
+        <p>Probá con otra zona o subí el valor máximo. También podemos buscar por vos fuera de nuestra cartera.</p>
+        <button class="btn btn--dark" type="button" data-reset>Ver todas las propiedades</button>
+      </div>
+    </section>
+
+    <nav class="next" aria-label="Página siguiente">
+      <a class="next__link" href="como-trabajamos.html">
+        <span class="next__label">De la primera reunión a la escritura</span>
+        <span class="next__title">Cómo trabajamos</span>
+      </a>
+    </nav>
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="footer">
+    <div class="footer__inner">
+      <p class="footer__brand">Lindero</p>
+      <address class="footer__offices">
+        <p><strong>San Isidro</strong><br>Av. del Libertador 16200</p>
+        <p><strong>José Ignacio</strong><br>Calle Los Teros s/n</p>
+      </address>
+      <ul class="footer__links" role="list">
+        <li><a href="mailto:privado@lindero.com.ar">privado@lindero.com.ar</a></li>
+        <li><a href="https://instagram.com/" target="_blank" rel="noopener">Instagram</a></li>
+      </ul>
+      <p class="footer__credit">Proyecto de portfolio. Diseño y desarrollo: <a href="https://estudiozou.netlify.app/" target="_blank" rel="noopener">Estudio Zou</a></p>
+    </div>
+  </footer>
+</body>
+</html>

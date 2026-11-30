@@ -1,0 +1,42 @@
+// =========================================================
+// LINDERO, PROPIEDADES DE AUTOR — Hoja de estilos principal
+// Compila a css/styles.css  ->  npm run build:css
+// Una sola hoja para todo el sitio: index.html y pages/*.html
+//
+//   abstracts/  variables, funciones y mixins (no generan CSS)
+//   base/       variables CSS, reset y tipografía
+//   components/ botones, campos, ficha de propiedad, galería,
+//               encabezado de página y enlace "siguiente"
+//   layout/     header, secciones y footer (iguales en todo el sitio)
+//   pages/      un archivo por página, con lo que solo usa esa página
+//   utilities/  accesibilidad
+// =========================================================
+
+// Base
+@use "base/root";
+@use "base/reset";
+@use "base/typography";
+
+// Componentes
+@use "components/button";
+@use "components/field";
+@use "components/card";
+@use "components/gallery";
+@use "components/page-head";
+@use "components/next";
+
+// Layout
+@use "layout/header";
+@use "layout/section";
+
+// Páginas
+@use "pages/inicio";            // index.html
+@use "pages/propiedades";       // pages/propiedades.html
+@use "pages/como-trabajamos";   // pages/como-trabajamos.html
+@use "pages/vender";            // pages/vender.html
+
+// Layout final
+@use "layout/footer";
+
+// Utilidades
+@use "utilities/accessibility";

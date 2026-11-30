@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Casos | Señal</title>
+  <meta name="description" content="Resultados de clientes de Señal: ecommerce, salud y software. Qué hicimos y cuánto cambiaron sus números.">
+  <meta name="theme-color" content="#2233ff">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%232233ff'/%3E%3Cpath d='M8 32c6-14 10-14 16 0s10 14 16 0 10-14 16 0' stroke='%23cbb9ff' stroke-width='5' fill='none' stroke-linecap='round'/%3E%3C/svg%3E">
+
+  <!-- Tipografías: Fontshare (un link por familia) -->
+  <link rel="preconnect" href="https://api.fontshare.com" crossorigin>
+  <link rel="stylesheet" href="https://api.fontshare.com/v2/css?f[]=tanker@400&amp;display=swap">
+  <link rel="stylesheet" href="https://api.fontshare.com/v2/css?f[]=switzer@400,500,600&amp;display=swap">
+
+  <!-- Estilos compilados desde scss/main.scss -->
+  <link rel="stylesheet" href="../css/styles.css">
+  <script src="../js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+  <!-- ================= HEADER ================= -->
+  <header class="header" id="header">
+    <div class="header__inner">
+      <a class="logo" href="../index.html" aria-label="Señal, ir al inicio">Señal</a>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav">
+        <span class="nav-toggle__bar"></span>
+        <span class="visually-hidden">Abrir menú</span>
+      </button>
+
+      <nav class="nav" id="nav" aria-label="Principal">
+        <ul class="nav__list" role="list">
+          <li><a class="nav__link" href="servicios.html">Servicios</a></li>
+          <li><a class="nav__link" href="casos.html" aria-current="page">Casos</a></li>
+          <li><a class="nav__link" href="diagnostico.html">Diagnóstico</a></li>
+        </ul>
+        <a class="btn btn--light btn--sm" href="contacto.html">Agendar una llamada</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido">
+    <header class="page-head">
+      <div class="page-head__inner">
+        <h1 class="page-head__title">Casos</h1>
+        <p class="page-head__lead">Algunos de los proyectos del último año. Cada número sale del panel de anuncios o del ecommerce del cliente.</p>
+      </div>
+    </header>
+
+    <section class="section cases" aria-label="Proyectos y resultados">
+      <ul class="cases__list" role="list">
+        <li class="case">
+          <img class="case__img" src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?w=900&q=70&auto=format&fit=crop" alt="Equipo trabajando con laptops alrededor de una mesa" width="900" height="600" loading="lazy">
+          <div class="case__body">
+            <p class="case__client">Cruz Alta, vinos de Mendoza</p>
+            <h2 class="case__headline">Duplicó las ventas de su tienda online sin aumentar el presupuesto</h2>
+            <p class="case__what">Reestructuramos las campañas de Meta por etapa del embudo y sumamos un flujo de mails para carritos abandonados.</p>
+          </div>
+          <dl class="case__metrics">
+            <div><dt>Ventas online</dt><dd>×2,1</dd></div>
+            <div><dt>Costo por compra</dt><dd>−38 %</dd></div>
+          </dl>
+        </li>
+        <li class="case">
+          <img class="case__img" src="https://images.unsplash.com/photo-1552664730-d307ca884978?w=900&q=70&auto=format&fit=crop" alt="Reunión de trabajo frente a una pizarra con notas" width="900" height="600" loading="lazy">
+          <div class="case__body">
+            <p class="case__client">Kinetik, centro de kinesiología</p>
+            <h2 class="case__headline">Agenda completa en sus dos sedes en cuatro meses</h2>
+            <p class="case__what">SEO local, perfil de Google optimizado y una landing con turnos online conectada a WhatsApp.</p>
+          </div>
+          <dl class="case__metrics">
+            <div><dt>Turnos por mes</dt><dd>+164 %</dd></div>
+            <div><dt>Llamadas desde Google</dt><dd>+3,4 mil</dd></div>
+          </dl>
+        </li>
+        <li class="case">
+          <img class="case__img" src="https://images.unsplash.com/photo-1600880292203-757bb62b4baf?w=900&q=70&auto=format&fit=crop" alt="Profesional trabajando en su escritorio" width="900" height="600" loading="lazy">
+          <div class="case__body">
+            <p class="case__client">Tramo, software para estudios contables</p>
+            <h2 class="case__headline">Bajó a la mitad lo que le cuesta conseguir cada demo</h2>
+            <p class="case__what">Campañas de Google por intención de búsqueda, nueva landing y secuencia de mails para quienes no agendaron.</p>
+          </div>
+          <dl class="case__metrics">
+            <div><dt>Costo por demo</dt><dd>−51 %</dd></div>
+            <div><dt>Demos por mes</dt><dd>+87</dd></div>
+          </dl>
+        </li>
+      </ul>
+    </section>
+
+    <nav class="next" aria-label="Página siguiente">
+      <a class="next__link" href="diagnostico.html">
+        <span class="next__label">¿Qué haríamos con tu negocio?</span>
+        <span class="next__title">Hacé el diagnóstico</span>
+      </a>
+    </nav>
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="footer">
+    <div class="footer__inner">
+      <p class="footer__brand">Señal</p>
+      <ul class="footer__links" role="list">
+        <li><a href="contacto.html">Contacto</a></li>
+        <li><a href="https://instagram.com/" target="_blank" rel="noopener">Instagram</a></li>
+        <li><a href="https://linkedin.com/" target="_blank" rel="noopener">LinkedIn</a></li>
+      </ul>
+      <p class="footer__credit">Proyecto de portfolio con marcas y resultados ficticios. Diseño y desarrollo: <a href="https://estudiozou.netlify.app/" target="_blank" rel="noopener">Estudio Zou</a></p>
+    </div>
+  </footer>
+</body>
+</html>

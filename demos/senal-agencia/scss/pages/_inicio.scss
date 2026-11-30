@@ -1,0 +1,96 @@
+// Hero: titular de cartel + onda que pasa de ruido a señal
+@use "../abstracts" as *;
+
+.hero {
+  // Ocupa la pantalla para que la onda se vea apenas carga
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  min-height: calc(100vh - var(--header-h));
+  min-height: calc(100svh - var(--header-h));
+  background: color(cobalt);
+  color: color(snow);
+  overflow: hidden;
+
+  &__inner {
+    @include container;
+    display: grid;
+    gap: 1.5rem;
+    padding-block: clamp(2rem, 5vw, 3.5rem) clamp(1rem, 3vw, 2rem);
+  }
+
+  // Texto y botones a la derecha, debajo del titular
+  &__aside {
+    justify-self: end;
+    max-width: 30rem;
+
+    @include respond(md) {
+      justify-self: start;
+    }
+  }
+
+  // Cada línea entra un poco más adentro: la forma del embudo
+  &__title {
+    font-size: clamp(3.1rem, 9.5vw, 8rem);
+    line-height: 0.92;
+
+    span {
+      display: block;
+      white-space: nowrap;
+    }
+
+    span:nth-child(2) {
+      padding-left: 0.6em;
+    }
+
+    span:nth-child(3) {
+      padding-left: 1.2em;
+    }
+
+    @include respond(sm) {
+      font-size: clamp(2.6rem, 13vw, 3.4rem);
+      span {
+        white-space: normal;
+      }
+    }
+  }
+
+  &__lead {
+    font-size: fs(md);
+    line-height: 1.45;
+    color: rgba(243, 244, 247, 0.9);
+  }
+
+  &__actions {
+    @include flex(center, flex-start, 0.75rem);
+    flex-wrap: wrap;
+    margin-top: 1.75rem;
+  }
+}
+
+.wave {
+  display: block;
+  width: 100%;
+  flex: none;
+  height: clamp(80px, 10vw, 130px);
+
+  &__path {
+    fill: none;
+    stroke: color(lilac);
+    stroke-width: 3;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+    vector-effect: non-scaling-stroke;
+  }
+
+  // El JS agrega .is-drawn después de generar la onda
+  &.is-ready &__path {
+    stroke-dasharray: var(--len);
+    stroke-dashoffset: var(--len);
+  }
+
+  &.is-drawn &__path {
+    stroke-dashoffset: 0;
+    transition: stroke-dashoffset 2.6s $ease;
+  }
+}

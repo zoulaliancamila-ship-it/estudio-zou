@@ -1,0 +1,69 @@
+// Botones
+@use "../abstracts" as *;
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 3rem;
+  padding: 0.75rem 1.4rem;
+  border: 2px solid transparent;
+  border-radius: 999px;
+  font-family: font(display);
+  font-weight: 700;
+  font-size: fs(base);
+  line-height: 1;
+  text-decoration: none;
+  transition: background-color 0.2s $ease, color 0.2s $ease, border-color 0.2s $ease;
+  @include focus-ring;
+
+  &--solid {
+    background: color(roast);
+    color: color(paper);
+
+    &:hover {
+      background: color(cherry);
+    }
+  }
+
+  &--ghost {
+    border-color: color(roast);
+
+    &:hover {
+      background: color(roast);
+      color: color(paper);
+    }
+  }
+
+  &--cherry {
+    background: color(cherry);
+    color: color(paper);
+
+    &:hover {
+      background: color(roast);
+    }
+  }
+
+  &--line {
+    border-color: color(roast);
+    background: transparent;
+
+    &:hover {
+      border-color: color(cherry);
+      color: color(cherry);
+    }
+  }
+
+  &--sm {
+    min-height: 2.5rem;
+    padding: 0.5rem 1rem;
+    font-size: fs(sm);
+  }
+
+  // Estado "reservado" que agrega el JS
+  &.is-done {
+    background: color(bean);
+    border-color: color(bean);
+    color: color(paper);
+  }
+}

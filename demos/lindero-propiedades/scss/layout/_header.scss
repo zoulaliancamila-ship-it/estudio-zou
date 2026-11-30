@@ -1,0 +1,141 @@
+// Header: transparente sobre la foto del hero, sólido al hacer scroll
+@use "../abstracts" as *;
+
+.header {
+  position: fixed;
+  inset: 0 0 auto;
+  z-index: 50;
+  color: color(bone);
+  transition: background-color 0.4s $ease, color 0.4s $ease;
+
+  &__inner {
+    @include container;
+    @include flex(center, space-between, 2rem);
+    height: var(--header-h);
+  }
+
+  // .is-scrolled: lo agrega el JS cuando se sale del hero del inicio
+  // .header--solid: páginas internas, que no tienen foto detrás
+  &.is-scrolled,
+  &--solid {
+    background: color(bone);
+    color: color(ink);
+    box-shadow: 0 1px 0 color(travertine);
+
+    .btn--outline-light {
+      border-color: color(ink);
+      color: color(ink);
+
+      &:hover,
+      &[aria-current="page"] {
+        background: color(ink);
+        color: color(bone);
+      }
+    }
+  }
+}
+
+.logo {
+  @include flex(center, flex-start, 0.6rem);
+  font-family: font(display);
+  font-size: fs(lg);
+  font-weight: 400;
+  text-decoration: none;
+  @include focus-ring;
+
+  &__mark {
+    width: 1.3rem;
+    fill: none;
+    stroke: color(bronze-light);
+    stroke-width: 2;
+  }
+}
+
+.nav {
+  @include flex(center, flex-end, 2.5rem);
+
+  &__list {
+    @include flex(center, flex-start, 2rem);
+  }
+
+  &__link {
+    font-size: fs(sm);
+    font-weight: 500;
+    letter-spacing: 0.02em;
+    text-decoration: none;
+    @include focus-ring;
+
+    &:hover,
+    &[aria-current="page"] {
+      text-decoration: underline;
+      text-underline-offset: 6px;
+      text-decoration-thickness: 1px;
+    }
+
+    // Página actual: subrayado en bronce
+    &[aria-current="page"] {
+      text-decoration-color: color(bronze);
+      text-decoration-thickness: 2px;
+    }
+  }
+}
+
+.nav-toggle {
+  display: none;
+  min-height: 2.75rem;
+  padding-inline: 0.5rem;
+  font-size: fs(sm);
+  font-weight: 500;
+  letter-spacing: 0.02em;
+  @include focus-ring;
+}
+
+@include respond(md) {
+  .nav-toggle {
+    display: block;
+  }
+
+  .nav {
+    position: fixed;
+    inset: var(--header-h) 0 auto;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 2rem;
+    padding: 2rem var(--gutter, 1.25rem) 2.5rem;
+    background: color(slate);
+    color: color(bone);
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.3s $ease, visibility 0.3s;
+
+    &.is-open {
+      opacity: 1;
+      visibility: visible;
+    }
+
+    &__list {
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 1.25rem;
+    }
+
+    &__link {
+      font-family: font(display);
+      font-size: fs(xl);
+      font-weight: 300;
+      letter-spacing: 0;
+    }
+
+    // Dentro del panel oscuro el botón siempre va en claro
+    .nav__cta {
+      border-color: rgba(246, 245, 241, 0.6) !important;
+      color: color(bone) !important;
+    }
+  }
+
+  // Menú abierto: el header se vuelve oscuro para unirse al panel
+  .header.menu-open {
+    background: color(slate);
+    color: color(bone);
+  }
+}

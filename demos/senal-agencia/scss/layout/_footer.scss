@@ -1,0 +1,43 @@
+// Footer
+@use "../abstracts" as *;
+
+.footer {
+  background: color(ink);
+  color: color(snow);
+
+  &__inner {
+    @include container;
+    display: grid;
+    grid-template-columns: auto 1fr auto;
+    align-items: center;
+    gap: 1.5rem 3rem;
+    padding-block: 2.5rem;
+
+    @include respond(md) {
+      grid-template-columns: 1fr;
+    }
+  }
+
+  &__brand {
+    font-family: font(display);
+    font-size: fs(xl);
+    line-height: 1;
+  }
+
+  &__links {
+    @include flex(center, flex-start, 1.5rem);
+  }
+
+  &__credit {
+    font-size: fs(sm);
+    color: rgba(243, 244, 247, 0.75);
+  }
+
+  a {
+    @include focus-ring(color(lilac));
+
+    &:hover {
+      color: color(lilac);
+    }
+  }
+}

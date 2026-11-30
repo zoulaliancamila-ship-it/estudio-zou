@@ -1,0 +1,59 @@
+// =========================================================
+// MIXINS Y FUNCIONES
+// =========================================================
+@use "sass:map";
+@use "variables" as *;
+
+// color(bronze) -> var(--bronze)
+@function color($name) {
+  // "#{...}" convierte nombres que Sass lee como colores (snow, tan) en texto
+  $key: "#{$name}";
+  @if not map.has-key($colors, $key) {
+    @error "El color `#{$key}` no existe en $colors.";
+  }
+  @return var(--#{$key});
+}
+
+// font(display) -> var(--font-display)
+@function font($name) {
+  @return var(--font-#{$name});
+}
+
+// fs(lg) -> 1.777rem
+@function fs($step) {
+  @return map.get($type-scale, $step);
+}
+
+// @include respond(md) { ... }  (mobile = max-width)
+@mixin respond($name) {
+  @media (max-width: map.get($breakpoints, $name)) {
+    @content;
+  }
+}
+
+@mixin container {
+  width: min(100% - 2 * #{$gutter}, $container);
+  margin-inline: auto;
+}
+
+@mixin flex($align: center, $justify: flex-start, $gap: 0) {
+  display: flex;
+  align-items: $align;
+  justify-content: $justify;
+  gap: $gap;
+}
+
+@mixin focus-ring($c: color(bronze)) {
+  &:focus-visible {
+    outline: 1px solid $c;
+    outline-offset: 4px;
+  }
+}
+
+// Texto chico con tracking leve para datos técnicos (m², dormitorios)
+@mixin spec-text {
+  font-family: font(text);
+  font-size: fs(sm);
+  font-weight: 500;
+  letter-spacing: 0.02em;
+}

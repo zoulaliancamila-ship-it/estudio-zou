@@ -1,0 +1,15 @@
+{
+  "name": "altura-cafe",
+  "version": "1.0.0",
+  "description": "Altura, café de especialidad. Proyecto de portfolio de Estudio Zou.",
+  "scripts": {
+    "build:css": "sass scss/main.scss css/styles.css --no-source-map --style=expanded",
+    "watch:css": "sass scss/main.scss css/styles.css --watch --style=expanded"
+  },
+  "author": "Camila Zoulalian",
+  "license": "UNLICENSED",
+  "devDependencies": {
+    "sass": "^1.104.0"
+  },
+  "private": true
+}

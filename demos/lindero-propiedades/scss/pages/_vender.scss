@@ -1,0 +1,74 @@
+// Vender con Lindero: formulario de tasación
+@use "../abstracts" as *;
+
+.appraisal {
+  &__grid {
+    display: grid;
+    grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr);
+    gap: clamp(2.5rem, 7vw, 7rem);
+
+    @include respond(md) {
+      grid-template-columns: 1fr;
+    }
+  }
+
+  &__facts {
+    display: grid;
+    align-content: start;
+    gap: 1rem;
+
+    li {
+      padding-top: 1rem;
+      border-top: 1px solid color(travertine);
+      color: color(ink-soft);
+    }
+
+    // En mobile el primer dato queda pegado al borde del encabezado: evitamos la doble línea
+    @include respond(md) {
+      li:first-child {
+        padding-top: 0;
+        border-top: 0;
+      }
+    }
+
+    strong {
+      display: block;
+      font-family: font(display);
+      font-size: fs(lg);
+      font-weight: 400;
+      color: color(ink);
+    }
+  }
+}
+
+.form {
+  display: grid;
+  gap: 1.25rem;
+  padding: clamp(1.5rem, 4vw, 3rem);
+  background: color(stone);
+
+  &__row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1.25rem 2rem;
+
+    @include respond(sm) {
+      grid-template-columns: 1fr;
+    }
+  }
+
+  .btn {
+    justify-self: start;
+    margin-top: 0.5rem;
+  }
+
+  &__success {
+    padding: 1rem 1.25rem;
+    border-left: 2px solid color(bronze);
+    background: color(bone);
+
+    &:focus {
+      outline: none;
+    }
+  }
+}
