@@ -31,7 +31,7 @@
 
   &__arrow {
     display: inline-block;
-    transition: transform 0.25s $ease-bounce;
+    transition: transform $dur-fast $ease-out;
   }
 
   &__link:hover &__title,

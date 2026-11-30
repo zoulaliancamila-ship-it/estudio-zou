@@ -12,10 +12,9 @@
 
   span {
     color: #fff;
-    font-family: font(editorial);
-    font-size: clamp(2.6rem, 9vw, 6.4rem);
-    font-style: italic;
-    font-weight: 800;
+    font-family: font(title);
+    font-size: clamp(3.4rem, 12vw, 8.6rem);
+    font-weight: 400;
     letter-spacing: 0.02em;
     text-transform: uppercase;
     @include extrude(5, 10px);

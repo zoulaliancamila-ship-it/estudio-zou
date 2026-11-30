@@ -1,13 +1,14 @@
 // =========================================================
 // FOOTER (igual en todas las páginas)
-// Fondo bordó y línea amarilla arriba para separarlo del contenido.
+// Fondo verde y línea arriba para que se distinga del contenido,
+// igual que la navbar.
 // =========================================================
 @use "../abstracts" as *;
 
 .footer {
   padding: 40px var(--gutter) 26px;
-  background: color(red-deep);
-  border-top: 2px solid color(yellow);
+  background: color(green);
+  border-top: 1px solid rgba(244, 222, 139, 0.35);
   font-family: font(label);
   font-size: 0.8rem;
   line-height: 1.8;

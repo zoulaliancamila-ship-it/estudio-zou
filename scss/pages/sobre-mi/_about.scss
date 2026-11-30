@@ -72,7 +72,7 @@ $polaroid-tilts: (
   background: color(cream);
   border-radius: 14px;
   box-shadow: var(--shadow);
-  transition: transform 0.35s $ease-bounce;
+  transition: transform $dur-fast $ease-out;
 
   @for $i from 1 through list.length($polaroid-tilts) {
     &:nth-child(#{$i}) {

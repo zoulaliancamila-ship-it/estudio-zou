@@ -4,7 +4,7 @@
 //
 // Estructura:
 //   abstracts/  variables, funciones y mixins (no generan CSS)
-//   base/       variables CSS, reset, tipografía y animaciones
+//   base/       fuentes propias, variables CSS, reset, tipografía y animaciones
 //   components/ piezas que se repiten en varias páginas
 //   layout/     navbar, secciones y footer (iguales en todo el sitio)
 //   pages/      una carpeta por página, con los estilos que solo usa esa página
@@ -12,6 +12,7 @@
 // =========================================================
 
 // Base
+@use "base/fonts";
 @use "base/root";
 @use "base/reset";
 @use "base/typography";

@@ -62,7 +62,7 @@
   if (!mail) return;
 
   var message = "Hola! Vengo desde tu web y quiero que nos juntemos para encarar el proyecto de mi emprendimiento. ¿Cuándo podrías?";
-  mail.href = "mailto:zoulaliancamila@gmail.com?subject=" + encodeURIComponent("Quiero encarar un proyecto web") +
+  mail.href = "mailto:estudiozou@gmail.com?subject=" + encodeURIComponent("Quiero encarar un proyecto web") +
     "&body=" + encodeURIComponent(message);
 })();
 

@@ -1,6 +1,8 @@
 // =========================================================
 // HERO (presentación + galería de proyectos)
 // Izquierda: quién soy y qué hago. Derecha: capturas de webs reales.
+// Asimétrico a propósito: la galería pesa más que el texto, y en el celu
+// los proyectos se ven antes que el título.
 // =========================================================
 @use "sass:map";
 @use "../../abstracts" as *;
@@ -23,9 +25,9 @@ $shots: (
 .hero {
   &__inner {
     display: grid;
-    grid-template-columns: 1fr 1.1fr;
-    align-items: center;
-    gap: 56px;
+    grid-template-columns: minmax(0, 0.78fr) minmax(0, 1.22fr);
+    align-items: end;
+    gap: 48px;
     padding: 30px 0 20px;
 
     @include respond(md) {
@@ -44,16 +46,8 @@ $shots: (
     min-width: 0;
   }
 
-  &__flag {
-    margin-bottom: 0;
-
-    &::before {
-      content: none;
-    }
-  }
-
   &__title {
-    font-size: clamp(3.6rem, 9vw, 7rem);
+    font-size: clamp(3.4rem, 7vw, 5.6rem);
     line-height: 0.92;
     letter-spacing: 0.01em;
     text-transform: uppercase;
@@ -133,19 +127,31 @@ $shots: (
   &__actions {
     display: flex;
     flex-wrap: wrap;
-    gap: 12px;
+    align-items: center;
+    gap: 12px 22px;
     margin-top: 6px;
+  }
+
+  // Segundo camino, más liviano que un botón
+  &__link {
+    padding-bottom: 2px;
+    font-weight: 700;
   }
 
   // ---------- Galería ----------
   &__visual {
     position: relative;
     min-width: 0;
+
+    // En el celu los proyectos van primero
+    @include respond(md) {
+      order: -1;
+    }
   }
 
   &__gallery {
     position: relative;
-    height: clamp(420px, 40vw, 540px);
+    height: clamp(440px, 44vw, 600px);
 
     @include respond(md) {
       display: flex;
@@ -209,7 +215,7 @@ $shots: (
   width: 68%;
   color: inherit;
   text-decoration: none;
-  transition: transform 0.35s $ease-bounce;
+  transition: transform $dur-fast $ease-out;
 
   .win {
     display: block;
